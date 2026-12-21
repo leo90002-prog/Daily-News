@@ -1,0 +1,241 @@
+{
+ "date": "2026-12-13",
+ "covers": {
+  "en": "News from Dec 8–13, 2026",
+  "ko": "2026년 12월 8~13일 뉴스"
+ },
+ "items": [
+  {
+   "headline": {
+    "en": "Stellantis keeps its Brampton plant with $477M deal",
+    "ko": "스텔란티스, 4억7700만 달러 지원받고 브램턴 공장 유지"
+   },
+   "summary": [
+    {
+     "en": "Deal: Ottawa and Ontario offer up to $477 million over three years (announced Dec 11); Stellantis cancels its planned sale of the plant",
+     "ko": "합의: 연방·온타리오 정부가 3년간 최대 4억7700만 달러 지원 (12월 11일 발표), 스텔란티스는 공장 매각 계획 취소"
+    },
+    {
+     "en": "Catch: no car is guaranteed yet. The plant has been idle since Dec 2023, about 2,200 workers are laid off, and a new auto project must be signed by July 1, 2027",
+     "ko": "조건: 아직 차 생산은 확정 아님. 2023년 12월부터 멈춘 공장, 약 2,200명 해고 상태, 2027년 7월 1일까지 새 자동차 사업 계약 필요"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Did you hear Ottawa is paying to keep the Brampton Stellantis plant? Do you think cars will ever be built there again?",
+     "ko": "정부가 돈 대서 브램턴 스텔란티스 공장 지킨다는 얘기 들었어요? 거기서 다시 차 만들 것 같아요?"
+    },
+    {
+     "en": "Would you rather the money go to EVs, parts or something else entirely?",
+     "ko": "그 돈을 전기차, 부품, 아니면 아예 다른 데 쓰는 게 나을까요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "iPhone in Canada",
+     "url": "https://www.iphoneincanada.ca/2026/12/11/stellantis-brampton-477-million-taxpayer-deal/"
+    },
+    {
+     "name": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/11/a-timeline-of-the-stellantis-assembly-plant-in-brampton-ont/"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Holiday travel: CBSA border tips",
+    "ko": "연휴 여행: 캐나다 국경청(CBSA) 국경 통과 팁"
+   },
+   "summary": [
+    {
+     "en": "Gifts: leave them unwrapped or in gift bags so officers can check them, and know the value in Canadian dollars of what you bought abroad",
+     "ko": "선물: 검사할 수 있게 포장하지 말거나 선물 가방에 넣고, 외국에서 산 물건 값을 캐나다 달러로 알아두기"
+    },
+    {
+     "en": "Don't bring: raw turkey or other poultry, or cannabis/CBD without a permit. Early mornings are usually quietest; holiday Mondays are busiest",
+     "ko": "가져오면 안 됨: 생 칠면조 등 가금류, 허가 없는 대마·CBD. 이른 아침이 한산하고 연휴 월요일이 가장 붐빔"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Are you crossing the border for the holidays this year? Any tips for beating the lineup?",
+     "ko": "올해 연휴에 국경 넘어가요? 줄 덜 서는 팁 있어요?"
+    },
+    {
+     "en": "Did you know you can't bring a raw turkey back from the States?",
+     "ko": "미국에서 생 칠면조 가지고 들어오면 안 된다는 거 알았어요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Seeker (CBSA release)",
+     "url": "https://theseeker.ca/2026/12/seeker-daily-brief-december-12-2026/"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Oil prices drop about 5%",
+    "ko": "유가 약 5% 급락"
+   },
+   "summary": [
+    {
+     "en": "Price: on Dec 11 Brent fell about 5% to $85 and U.S. oil to about $77 a barrel",
+     "ko": "가격: 12월 11일 브렌트유 약 5% 내려 85달러, 미국 원유 약 77달러"
+    },
+    {
+     "en": "Why: hopes the Iran conflict will calm down, plus weaker oil buying by China. Tech stocks bounced back the same day",
+     "ko": "이유: 이란 분쟁이 진정될 거라는 기대와 중국 원유 수입 감소. 같은 날 기술주는 반등"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Gas prices have been crazy this year. Do you think they'll finally come down before Christmas?",
+     "ko": "올해 기름값 장난 아니었죠. 크리스마스 전에 좀 내릴까요?"
+    },
+    {
+     "en": "Do you fill up at the Costco gas station? How long was the line last time?",
+     "ko": "코스트코 주유소에서 넣어요? 지난번엔 줄 얼마나 길었어요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "XTB market summary",
+     "url": "https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-tech-leads-wall-street-rebound-as-oil-and-gas-plunge"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Israel has a new prime minister",
+    "ko": "이스라엘 새 총리 취임"
+   },
+   "summary": [
+    {
+     "en": "Vote: on Dec 10 parliament approved Gadi Eisenkot, a former army chief, 58–50. He replaces Benjamin Netanyahu, who led for 19 years in total",
+     "ko": "표결: 12월 10일 의회가 전 군 참모총장 가디 아이젠코트를 58대 50으로 승인. 통산 19년 집권한 네타냐후를 대신함"
+    },
+    {
+     "en": "Next: Yair Lapid is foreign minister. Eisenkot promised an inquiry into the Oct 7, 2023 attack and to keep Iran from nuclear weapons",
+     "ko": "다음: 야이르 라피드가 외무장관. 아이젠코트는 2023년 10월 7일 공격 조사와 이란 핵무기 저지를 약속"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Did you see Israel changed prime ministers this week? I thought Netanyahu would be there forever.",
+     "ko": "이번 주 이스라엘 총리 바뀐 거 봤어요? 네타냐후가 계속할 줄 알았어요."
+    },
+    {
+     "en": "Do you follow news from the Middle East, or is it too much these days?",
+     "ko": "중동 뉴스 챙겨 봐요, 아니면 요즘은 너무 많아서 피해요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Cyprus agrees to two new border crossings",
+    "ko": "키프로스, 남북 통로 2곳 추가 합의"
+   },
+   "summary": [
+    {
+     "en": "Deal: on Dec 10 in New York, Greek Cypriot and Turkish Cypriot leaders agreed to open crossings at Mia Milia and Athienou",
+     "ko": "합의: 12월 10일 뉴욕에서 그리스계·튀르키예계 키프로스 지도자가 미아 밀리아와 아티에누 통로를 열기로 함"
+    },
+    {
+     "en": "Also: it was the last Cyprus meeting for UN chief António Guterres, who leaves office at the end of 2026",
+     "ko": "참고: 연말에 물러나는 구테흐스 유엔 사무총장의 마지막 키프로스 회담"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Have you ever been to Cyprus? I hear it's split in two.",
+     "ko": "키프로스 가 본 적 있어요? 섬이 둘로 나뉘어 있대요."
+    },
+    {
+     "en": "Who do you think will be the next head of the UN?",
+     "ko": "다음 유엔 사무총장은 누가 될 것 같아요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/11/mia-milia-and-athienou-crossing-points-agreed-at-new-york-talks"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "EU will tax vapes for the first time",
+    "ko": "EU, 처음으로 전자담배에 세금"
+   },
+   "summary": [
+    {
+     "en": "Deal: on Dec 11 EU countries agreed minimum taxes on vape liquid (€0.36 per ml) and heated tobacco, starting in 2032",
+     "ko": "합의: 12월 11일 EU 국가들이 전자담배 액상(ml당 0.36유로)과 궐련형 전자담배 최소 세금에 합의, 2032년부터"
+    },
+    {
+     "en": "Cigarettes: the minimum tax will more than double, from €90 to €200 per 1,000, phased in from 2028",
+     "ko": "일반 담배: 최소 세금이 1,000개비당 90유로에서 200유로로 두 배 넘게, 2028년부터 단계적"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Did you hear Europe is going to tax vapes? Do you think Canada will raise vape taxes too?",
+     "ko": "유럽이 전자담배에 세금 매긴대요. 캐나다도 더 올릴 것 같아요?"
+    },
+    {
+     "en": "Do taxes actually make people quit, or just buy somewhere cheaper?",
+     "ko": "세금 올리면 정말 끊을까요, 아니면 싼 데서 사기만 할까요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/11/eu-countries-agree-to-tax-vapes-and-heated-tobacco-for-the-first-time-but-critics-say-the-"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Laurene Powell Jobs to spend $3.4B on climate",
+    "ko": "로렌 파월 잡스, 기후에 34억 달러 쓴다"
+   },
+   "summary": [
+    {
+     "en": "Pledge: Steve Jobs' widow will spend about US$3.4 billion over 10 years through her Waverley Street Foundation",
+     "ko": "약속: 스티브 잡스의 아내가 자기 재단(Waverley Street)을 통해 10년간 약 34억 달러 사용"
+    },
+    {
+     "en": "Focus: clean energy and sustainability, at a time when other billionaires are pulling back on climate giving",
+     "ko": "분야: 청정에너지·지속 가능성. 다른 억만장자들은 기후 기부를 줄이는 중"
+    }
+   ],
+   "talk": [
+    {
+     "en": "If you had a few billion dollars to give away, what would you spend it on?",
+     "ko": "몇십억 달러를 기부할 수 있다면 어디에 쓰고 싶어요?"
+    },
+    {
+     "en": "Do you think big donations like this actually change much?",
+     "ko": "이런 큰 기부가 실제로 많이 바꿀까요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/08/laurene-powell-jobs-spending-3-4-billion-on-climate-as-other-billionaires-pull-back/"
+    }
+   ]
+  }
+ ]
+}

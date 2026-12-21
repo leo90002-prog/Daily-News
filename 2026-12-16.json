@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-16",
+ "covers": {
+  "en": "News from Dec 10–16, 2026",
+  "ko": "2026년 12월 10~16일 뉴스"
+ },
+ "items": [
+  {
+   "headline": {
+    "en": "Inflation drops to 2.4% on cheaper gas",
+    "ko": "휘발유값 내려 물가 상승률 2.4%로 하락"
+   },
+   "summary": [
+    {
+     "en": "Rate: Canada's inflation fell to 2.4% in November from 3.1% in October (released Dec 14). Gas prices dropped 13.6% in one month",
+     "ko": "수치: 11월 물가 상승률 2.4%, 10월 3.1%에서 하락 (12월 14일 발표). 휘발유값 한 달 새 13.6% 하락"
+    },
+    {
+     "en": "Still up: groceries +1.5% (beef +5.1%, tomatoes +20%), plane tickets +26%. Appliances rose only 1.1%",
+     "ko": "여전히 오름: 식료품 1.5%(소고기 5.1%, 토마토 20%), 항공권 26%. 가전제품은 1.1%만 상승"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Have you noticed gas got cheaper this month? Where are you filling up?",
+     "ko": "이번 달 기름값 내린 거 느꼈어요? 어디서 넣어요?"
+    },
+    {
+     "en": "Flights are up 26% from last year. Are you still flying anywhere for the holidays?",
+     "ko": "항공권이 작년보다 26% 올랐대요. 그래도 연휴에 비행기 타고 어디 가요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TodoCanada (Statistics Canada)",
+     "url": "https://www.todocanada.ca/canada-inflation-rate-falls-to-2-4-but-grocery-prices-remain-high/"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "G20 ends; Canada teams up with Brazil and Mexico",
+    "ko": "G20 폐막, 캐나다·브라질·멕시코 협력 틀 출범"
+   },
+   "summary": [
+    {
+     "en": "Summit: the two-day G20 in Miami wrapped up Dec 15. Carney warned that AI-powered cyberattacks are a growing threat to every country",
+     "ko": "회의: 마이애미 G20이 12월 15일 이틀 일정 마침. 카니 총리는 AI를 이용한 사이버 공격이 모든 나라에 커지는 위협이라고 경고"
+    },
+    {
+     "en": "New: Canada, Brazil and Mexico launched a framework on trade, critical minerals, food security and fighting organized crime; leaders meet again in 2027",
+     "ko": "새로운 것: 캐나다·브라질·멕시코가 무역, 핵심 광물, 식량 안보, 조직범죄 대응 협력 틀 출범, 2027년 정상회의 예정"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Did you know Canada is building closer trade ties with Brazil and Mexico? Any Brazilian or Mexican food you love?",
+     "ko": "캐나다가 브라질·멕시코랑 무역 협력 강화한대요. 좋아하는 브라질이나 멕시코 음식 있어요?"
+    },
+    {
+     "en": "Have you ever been to Mexico or Brazil on vacation?",
+     "ko": "멕시코나 브라질로 휴가 가 본 적 있어요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NOW Media",
+     "url": "https://www.nowmediacities.com/news/5-things-you-need-to-know-this-morning-dec-15-2026/"
+    },
+    {
+     "name": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/14/carney-tells-g20-we-are-all-under-attack-live-updates-here/"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "No Canada–U.S. trade deal before January",
+    "ko": "캐나다·미국 무역 합의, 1월 전엔 어려울 듯"
+   },
+   "summary": [
+    {
+     "en": "Status: talks are stuck on autos, steel and aluminum. U.S. officials say a deal is unlikely before early next year",
+     "ko": "현황: 자동차·철강·알루미늄에서 협상 막힘. 미국 측은 내년 초 전엔 합의 어렵다고 함"
+    },
+    {
+     "en": "Risk: Trump has promised steeper tariffs on Canadian cars and parts in January; Carney says Canada won't sign a bad deal",
+     "ko": "위험: 트럼프는 1월에 캐나다 자동차·부품 관세를 더 올리겠다고 함, 카니 총리는 나쁜 합의엔 서명 안 한다고 밝힘"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Do you think the car tariffs will make vehicles more expensive here too?",
+     "ko": "자동차 관세 때문에 여기 차값도 오를까요?"
+    },
+    {
+     "en": "Are you buying more Canadian-made products these days?",
+     "ko": "요즘 캐나다산 제품 더 찾아 사요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/14/carney-tells-g20-we-are-all-under-attack-live-updates-here/"
+    },
+    {
+     "name": "NOW Media",
+     "url": "https://www.nowmediacities.com/news/5-things-you-need-to-know-this-morning-dec-15-2026/"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Canada keeps its top AAA credit rating",
+    "ko": "캐나다, 최고 신용등급 AAA 유지"
+   },
+   "summary": [
+    {
+     "en": "Rating: S&P confirmed Canada's AAA rating with a stable outlook, but warned weaker government finances could put it at risk",
+     "ko": "등급: S&P가 캐나다 AAA·안정적 전망 유지, 다만 재정 악화 시 위험할 수 있다고 경고"
+    },
+    {
+     "en": "Also: the budget watchdog found federal departments left $9 billion unspent in 2025–26, up from $6.5 billion",
+     "ko": "참고: 의회예산처는 연방 부처가 2025~26년 예산 90억 달러를 못 썼다고 발표 (전년 65억 달러)"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Canada still has a AAA rating. Does that mean anything to you day to day?",
+     "ko": "캐나다가 아직 AAA 등급이래요. 일상에서 체감돼요?"
+    },
+    {
+     "en": "If you had $9 billion of government money to spend, what would you fix first?",
+     "ko": "정부 돈 90억 달러가 있다면 뭐부터 고치고 싶어요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NOW Media",
+     "url": "https://www.nowmediacities.com/news/5-things-you-need-to-know-this-morning-dec-15-2026/"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Benefits go up 2.6% in 2027",
+    "ko": "2027년 정부 혜택 2.6% 인상"
+   },
+   "summary": [
+    {
+     "en": "Change: the CRA set 2027 indexation at 2.6%, so benefits and tax brackets rise with prices",
+     "ko": "변화: 국세청(CRA)이 2027년 물가 연동률을 2.6%로 정해 각종 혜택·세율 구간이 올라감"
+    },
+    {
+     "en": "Example: the top Canada Child Benefit for a child under six rises from $8,157 to $8,369 a year, starting with the July 2027 payment",
+     "ko": "예: 6세 미만 자녀 캐나다 아동수당 최대액 연 8,157달러 → 8,369달러, 2027년 7월 지급분부터"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Did you see child benefits are going up next year? Will that help your family?",
+     "ko": "내년에 아동수당 오른대요. 가족에게 도움 될까요?"
+    },
+    {
+     "en": "Do you do your own taxes or use someone?",
+     "ko": "세금 신고 직접 해요, 아니면 맡겨요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Canada News Media",
+     "url": "https://canadanewsmedia.ca/the-canada-brief-week-of-december-14-2026"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Cellphone plans much cheaper than in 2019",
+    "ko": "휴대폰 요금, 2019년보다 크게 저렴"
+   },
+   "summary": [
+    {
+     "en": "Prices: cellphone service cost 46.6% less in October 2026 than in October 2019, according to Statistics Canada data",
+     "ko": "가격: 통계청 자료로 2026년 10월 휴대폰 요금이 2019년 10월보다 46.6% 저렴"
+    },
+    {
+     "en": "But: home internet prices fell only 2.9% over the same time",
+     "ko": "하지만: 같은 기간 집 인터넷 요금은 2.9%만 내림"
+    }
+   ],
+   "talk": [
+    {
+     "en": "What do you pay for your phone plan now? Have you switched carriers lately?",
+     "ko": "요즘 휴대폰 요금 얼마 내요? 최근에 통신사 바꿨어요?"
+    },
+    {
+     "en": "Do members ask you about phone plans when they buy a new phone here?",
+     "ko": "회원들이 여기서 폰 살 때 요금제도 물어봐요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Canada News Media",
+     "url": "https://canadanewsmedia.ca/the-canada-brief-week-of-december-14-2026"
+    }
+   ]
+  }
+ ]
+}

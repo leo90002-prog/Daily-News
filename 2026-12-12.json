@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-12",
+ "covers": {"en": "News from Dec 7–12, 2026", "ko": "2026년 12월 7~12일 뉴스"},
+ "items": [
+  {"headline": {"en": "Bank of Canada raises rates", "ko": "캐나다 중앙은행 금리 인상"},
+   "summary": [
+    {"en": "Rate: up 0.25 point to 2.75% on Dec 9, because inflation (3.1% in October) is still too high", "ko": "금리: 12월 9일 0.25%p 올려 2.75%, 물가(10월 3.1%)가 아직 높기 때문"},
+    {"en": "Why it matters: loans, mortgages and store financing can cost a bit more. Next decision is Jan 27, 2027", "ko": "의미: 대출·모기지·할부 이자가 조금 오를 수 있음. 다음 발표는 2027년 1월 27일"}],
+   "talk": [
+    {"en": "Did you see the Bank of Canada raised rates again? Are you watching your mortgage or car loan?", "ko": "캐나다 중앙은행이 또 금리 올린 거 봤어요? 모기지나 차 할부 신경 쓰여요?"},
+    {"en": "Do you think people will put off big purchases like TVs and fridges this winter?", "ko": "이번 겨울에 사람들이 TV나 냉장고 같은 큰 물건 사는 걸 미룰 것 같아요?"}],
+   "sources": [{"name": "Bank of Canada", "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"}]},
+  {"headline": {"en": "U.S. Fed also raises rates", "ko": "미국 연준도 금리 인상"},
+   "summary": [
+    {"en": "Rate: the Federal Reserve raised its rate to 4–4.25% on Dec 9, a unanimous vote, despite calls from the White House to cut", "ko": "금리: 미 연준이 12월 9일 만장일치로 4~4.25%로 인상, 백악관의 인하 요구에도"},
+    {"en": "Outlook: officials expect two more small hikes in 2027 as U.S. growth stays strong", "ko": "전망: 미국 경제가 강해서 2027년에 두 번 더 소폭 인상 예상"}],
+   "talk": [
+    {"en": "Both Canada and the U.S. raised rates the same day. Do you shop across the border at all?", "ko": "캐나다랑 미국이 같은 날 금리를 올렸대요. 혹시 미국 가서 쇼핑하세요?"},
+    {"en": "Have you noticed prices going up on anything you buy every week?", "ko": "매주 사는 물건 중에 가격 오른 거 느끼세요?"}],
+   "sources": [{"name": "OPB / Associated Press", "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"}]},
+  {"headline": {"en": "Liberals gain in Canada's by-elections", "ko": "캐나다 보궐선거, 자유당 의석 늘어"},
+   "summary": [
+    {"en": "Result: in six by-elections on Dec 7, Carney's Liberals won three seats, a net gain of one, and now hold 176 seats", "ko": "결과: 12월 7일 6곳 보궐선거에서 카니 총리의 자유당이 3석 승리, 순증 1석, 현재 176석"},
+    {"en": "Also: the NDP won two Montreal seats", "ko": "그 밖에: 신민당(NDP)이 몬트리올에서 2석 차지"}],
+   "talk": [
+    {"en": "Did your area have a by-election this week, or was it all out east?", "ko": "이번 주 보궐선거, 우리 지역도 있었어요? 아니면 동부 쪽만이었나요?"},
+    {"en": "Do you usually follow Ottawa news, or only around election time?", "ko": "평소에 오타와 정치 뉴스 챙겨 봐요, 아니면 선거 때만 봐요?"}],
+   "sources": [{"name": "WCAX / Associated Press", "url": "https://www.wcax.com/2026/12/08/carneys-liberals-expand-majority-canadian-special-elections-face-setback-left/"}]},
+  {"headline": {"en": "Putin's year-end news conference", "ko": "푸틴 연말 기자회견"},
+   "summary": [
+    {"en": "What he said: on Dec 10, Putin gave no timeline to end the war in Ukraine and said Russia expects to take all of the Donetsk region", "ko": "내용: 12월 10일 푸틴이 우크라이나 전쟁 종료 시점은 말하지 않고 도네츠크 지역 전체를 차지하겠다고 함"},
+    {"en": "Economy: he predicted about 1% growth for Russia this year, despite sanctions", "ko": "경제: 제재에도 올해 러시아 성장률 약 1% 예상"}],
+   "talk": [
+    {"en": "It's been almost four years since the war started. Do you still follow the peace talks?", "ko": "전쟁 시작된 지 거의 4년이네요. 평화 협상 소식 아직 챙겨 보세요?"},
+    {"en": "Do you think things will look different in the world by this time next year?", "ko": "내년 이맘때쯤엔 세상이 좀 달라져 있을 것 같아요?"}],
+   "sources": [{"name": "Euronews", "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"}]},
+  {"headline": {"en": "Iran shuts down for a day to save fuel", "ko": "이란, 연료 아끼려 하루 전국 휴무"},
+   "summary": [
+    {"en": "What happened: Iran closed government offices on Dec 9 to save gas and slow the flu, with schools online", "ko": "상황: 이란이 12월 9일 가스 절약과 독감 확산 방지를 위해 관공서 휴무, 학교는 온라인 수업"},
+    {"en": "Why: a winter gas shortage plus a U.S. naval blockade; power cuts are rotating across cities", "ko": "이유: 겨울철 가스 부족 + 미국 해상 봉쇄, 도시마다 순환 정전"}],
+   "talk": [
+    {"en": "Can you imagine a whole country taking a day off just to save heat? How's your heating bill this winter?", "ko": "난방 아끼려고 나라 전체가 하루 쉰다니 상상 돼요? 이번 겨울 난방비는 어때요?"},
+    {"en": "Do you keep a backup plan at home for power outages, like a generator or power bank?", "ko": "집에 정전 대비해서 발전기나 보조배터리 같은 거 준비해 둬요?"}],
+   "sources": [{"name": "Hürriyet Daily News", "url": "https://www.hurriyetdailynews.com/iran-announces-1-day-nationwide-shutdown-amid-deepening-energy-crisis-230316"}]},
+  {"headline": {"en": "Diana's 'revenge dress' sells for $5.8M", "ko": "다이애나 '리벤지 드레스' 580만 달러 낙찰"},
+   "summary": [
+    {"en": "Sale: Princess Diana's black 1994 dress by Christina Stambolian sold at Sotheby's New York on Dec 9", "ko": "경매: 다이애나비의 1994년 검은 드레스(크리스티나 스탐볼리안 디자인)가 12월 9일 소더비 뉴욕에서 낙찰"},
+    {"en": "Price: US$5.8 million, far above the $150,000–300,000 estimate", "ko": "가격: 580만 달러, 예상가 15만~30만 달러를 훨씬 넘음"}],
+   "talk": [
+    {"en": "Can you believe a dress sold for $5.8 million? What's the most you'd ever spend on one outfit?", "ko": "드레스 한 벌이 580만 달러래요! 옷 한 벌에 최대 얼마까지 써 볼 수 있어요?"},
+    {"en": "If you could own one famous item from history, what would it be?", "ko": "역사 속 유명한 물건 하나 가질 수 있다면 뭘 갖고 싶어요?"}],
+   "sources": [{"name": "Gulf Today / AFP", "url": "https://gulftoday.ae/news/2026/12/09/dianas-revenge-dress-sells-for-58m-at-new-york-auction"}]},
+  {"headline": {"en": "Nvidia CEO takes a $1 salary", "ko": "엔비디아 CEO 연봉 1달러"},
+   "summary": [
+    {"en": "What happened: Nvidia cut Jensen Huang's base pay to $1 a year with no bonuses until early 2028, after a leadership shake-up in November", "ko": "내용: 엔비디아가 11월 경영진 교체 소동 후 젠슨 황 CEO 기본급을 2028년 초까지 연 1달러로, 보너스 없음"},
+    {"en": "Context: his Nvidia shares are worth about US$123 billion, so the cut is mostly symbolic. Nvidia chips power most AI and many gaming laptops", "ko": "참고: 보유 주식이 약 1,230억 달러라 상징적 조치. 엔비디아 칩은 AI와 게이밍 노트북 대부분에 쓰임"}],
+   "talk": [
+    {"en": "Nvidia's CEO now earns $1 a year. Would you take that deal if you owned billions in stock?", "ko": "엔비디아 CEO 연봉이 1달러래요. 주식이 수십억이면 그 조건 받아들이겠어요?"},
+    {"en": "Customers ask about RTX laptops a lot. Do you game at all, on PC or console?", "ko": "손님들이 RTX 노트북 많이 물어보잖아요. 게임 해요? PC나 콘솔로?"}],
+   "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by"}]}
+ ]
+}
