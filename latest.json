@@ -1,203 +1,231 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "covers": {
-  "en": "News from Dec 15–21, 2026",
-  "ko": "2026년 12월 15~21일 뉴스"
+  "en": "News from Dec 18–22, 2026",
+  "ko": "2026년 12월 18~22일 뉴스"
  },
  "items": [
   {
    "headline": {
-    "en": "Ottawa: your money is safe despite cyber warnings",
-    "ko": "정부 \"사이버 경고에도 예금은 안전\""
+    "en": "U.S. threat to double tariffs on Canadian cars from Jan. 1",
+    "ko": "미국, 1월 1일부터 캐나다 자동차 관세 두 배 위협"
    },
    "summary": [
     {
-     "en": "Warning: on Dec 15 Ottawa said countries like China and Russia are preparing cyberattacks that could hit power, water, phones and banking, and suggested keeping some cash and small bills at home",
-     "ko": "경고: 12월 15일 정부가 중국·러시아 등이 전기·수도·통신·은행을 노린 사이버 공격을 준비 중이라며 집에 현금·소액권을 조금 두라고 권고"
+     "en": "Threat: President Trump has threatened to raise U.S. tariffs on Canadian cars and parts from 25% to 50% on Jan. 1, 2027",
+     "ko": "위협: 트럼프 대통령이 2027년 1월 1일부터 캐나다산 자동차·부품 관세를 25%에서 50%로 올리겠다고 위협"
     },
     {
-     "en": "Update: on Dec 20 the government said Canadians' deposits are safe and it is working with banks and regulators to protect them",
-     "ko": "후속: 12월 20일 정부는 예금은 안전하며 은행·감독 기관과 함께 보호하고 있다고 밝힘"
+     "en": "Talks: the U.S. ambassador said the date could slip briefly if there is \"real progress\"; no executive order had been issued as of mid-December",
+     "ko": "협상: 미국 대사는 \"실질적 진전\"이 있으면 잠시 미뤄질 수 있다고 함, 12월 중순까지 행정명령은 안 나옴"
     }
    ],
    "talk": [
     {
-     "en": "Do you keep any cash at home in case the cards stop working?",
-     "ko": "카드가 안 될 때를 대비해 집에 현금 좀 두세요?"
+     "en": "Are you thinking of buying a car before prices go up?",
+     "ko": "가격 오르기 전에 차 살 생각 있어요?"
     },
     {
-     "en": "If the payment system went down here, how would we handle the lineups?",
-     "ko": "여기 결제 시스템이 멈추면 줄은 어떻게 감당할까요?"
+     "en": "Have customers been asking whether TV or appliance prices will change in January?",
+     "ko": "1월에 TV나 가전 가격이 바뀌냐고 묻는 손님 있었어요?"
     }
    ],
    "sources": [
     {
-     "name": "CP24 (CP)",
-     "url": "https://www.cp24.com/news/canada/2026/12/15/canada-warns-foreign-adversaries-planning-cyberattacks/"
-    },
-    {
-     "name": "Global National (Dec 20)",
-     "url": "https://mblip.com/global-national-dec-20-2026-feds-assure-canadians-money-is-safe-after-cyberattack-warnings/"
+     "name": "The Rio Times (Dec 21)",
+     "url": "https://www.riotimesonline.com/usa-canada-intelligence-brief-monday-december-21-2026/"
     }
    ]
   },
   {
    "headline": {
-    "en": "Winter storm heads for the Prairies",
-    "ko": "대초원 지역에 겨울 폭풍"
+    "en": "Christmas dinner is cheapest in Manitoba",
+    "ko": "크리스마스 저녁, 매니토바가 제일 저렴"
    },
    "summary": [
     {
-     "en": "Forecast: Environment Canada warns of 15–30 cm of snow in southern Saskatchewan, including Regina and Saskatoon, Monday to Tuesday",
-     "ko": "예보: 캐나다 환경부가 월~화요일 리자이나·새스커툰 등 서스캐처원 남부에 눈 15~30cm 경고"
+     "en": "Survey: Dalhousie University's Agri-Food Analytics Lab and the SAVR app put a Christmas dinner for eight at $117.42 on average in Canada, about $14.68 a person",
+     "ko": "조사: 달하우지 대학 농식품 분석 연구소와 SAVR 앱, 8인 크리스마스 저녁 평균 $117.42 (1인 약 $14.68)"
     },
     {
-     "en": "Travel: blizzard conditions are possible on the Trans-Canada west of Regina; the snow spreads east Monday afternoon",
-     "ko": "교통: 리자이나 서쪽 트랜스캐나다 고속도로에 눈보라 가능, 월요일 오후 동쪽으로 확대"
+     "en": "Provinces: Manitoba is the most affordable province and B.C. the most expensive",
+     "ko": "지역: 매니토바가 가장 저렴하고 BC가 가장 비쌈"
     }
    ],
    "talk": [
     {
-     "en": "Are you driving anywhere for Christmas? Have you checked the road reports?",
-     "ko": "크리스마스에 차로 어디 가요? 도로 상황 확인했어요?"
+     "en": "What's on your Christmas dinner table this year?",
+     "ko": "올해 크리스마스 저녁엔 뭐 드세요?"
     },
     {
-     "en": "Do you keep a winter emergency kit in your car?",
-     "ko": "차에 겨울 비상용품 챙겨 다녀요?"
+     "en": "Turkey or ham at your place?",
+     "ko": "댁은 칠면조예요, 햄이에요?"
     }
    ],
    "sources": [
     {
-     "name": "Canada News Media",
-     "url": "https://canadanewsmedia.ca/saskatchewan-winter-storm-watch-regina-saskatoon-dec-20"
+     "name": "Western Standard (Dec 18)",
+     "url": "https://www.westernstandard.news/news/christmas-dinner-cheapest-in-manitoba-priciest-in-bc/79704"
     }
    ]
   },
   {
    "headline": {
-    "en": "World Juniors start Dec 26 in Alberta",
-    "ko": "세계 주니어 하키 선수권, 12월 26일 앨버타서 개막"
+    "en": "Storms ahead of Christmas Eve on the Prairies and in northwest Ontario",
+    "ko": "크리스마스이브 앞두고 대초원·온타리오 북서부에 폭풍"
    },
    "summary": [
     {
-     "en": "Tournament: Canada hosts in Edmonton and Red Deer from Dec 26 to the gold-medal game on Jan 5",
-     "ko": "대회: 12월 26일부터 1월 5일 결승까지 에드먼턴·레드디어에서 캐나다 개최"
+     "en": "Ontario: a winter storm watch for Thunder Bay and 19 areas, Wednesday morning to Thursday night, with 10–30 cm of snow and possible freezing rain",
+     "ko": "온타리오: 선더베이 등 20개 지역 겨울 폭풍 주의보, 수요일 아침~목요일 밤, 눈 10~30cm, 어는 비 가능"
     },
     {
-     "en": "Team: Canada opens vs Switzerland on Dec 26; the roster includes 16-year-old Maddox Schultz of the Regina Pats",
-     "ko": "팀: 12월 26일 스위스와 첫 경기, 리자이나 팻츠의 16세 매덕스 슐츠도 대표팀에 뽑힘"
+     "en": "Saskatchewan: blizzard warnings for 41 rural municipalities and storm warnings for Regina and Saskatoon, 20–30 cm",
+     "ko": "서스캐처원: 41개 지역 눈보라 경보, 리자이나·새스커툰 폭풍 경보, 20~30cm"
     }
    ],
    "talk": [
     {
-     "en": "Are you watching the World Juniors over the holidays? Who do you think wins gold?",
-     "ko": "연휴에 세계 주니어 하키 봐요? 누가 금메달 딸 것 같아요?"
+     "en": "Are you driving anywhere for Christmas? Check the highway report first.",
+     "ko": "크리스마스에 차로 어디 가세요? 출발 전에 도로 상황 꼭 확인하세요."
     },
     {
-     "en": "Do you have a Boxing Day tradition, like hockey or shopping?",
-     "ko": "박싱데이 전통 있어요? 하키 보기나 쇼핑 같은?"
+     "en": "Do you keep a winter kit in your car?",
+     "ko": "차에 겨울 비상 키트 두고 다녀요?"
     }
    ],
    "sources": [
     {
-     "name": "theScore",
-     "url": "https://www.thescore.com/nhl/news/3678018/schultz-16-named-to-roster-as-canada-unveils-2027-wjhc-squad"
+     "name": "Canada News Media (Dec 21)",
+     "url": "https://canadanewsmedia.ca/thunder-bay-winter-storm-watch-christmas-eve/"
     }
    ]
   },
   {
    "headline": {
-    "en": "Russia promises Christmas truce in Ukraine",
-    "ko": "러시아, 우크라이나에 성탄 휴전 약속"
+    "en": "SpaceX catches its Starship booster on flight 16",
+    "ko": "스페이스X, 16번째 스타십 비행에서 부스터 잡아"
    },
    "summary": [
     {
-     "en": "Plan: the first of three holiday truces Russia pledged is set for Dec 24–26",
-     "ko": "계획: 러시아가 약속한 연휴 휴전 3번 중 첫 번째가 12월 24~26일"
+     "en": "Launch: SpaceX flew its 16th Starship test from Starbase, Texas, and the tower's arms caught the Super Heavy booster",
+     "ko": "발사: 텍사스 스타베이스에서 16번째 스타십 시험 비행, 발사탑 팔이 슈퍼 헤비 부스터를 잡음"
     },
     {
-     "en": "Context: fighting continued this weekend, and both sides recently swapped hundreds of prisoners",
-     "ko": "배경: 이번 주말에도 교전이 이어졌고, 최근 양측이 포로 수백 명을 교환"
+     "en": "Next: the flight carried Starlink V3 satellites; a catch of the upper stage too was not confirmed in early reports",
+     "ko": "다음: 스타링크 V3 위성을 실었고, 위 단(우주선)까지 잡았는지는 초기 보도에서 확인 안 됨"
     }
    ],
    "talk": [
     {
-     "en": "Do you think a holiday truce could turn into something longer?",
-     "ko": "연휴 휴전이 더 오래 이어질 수 있을까요?"
+     "en": "Did you ever watch a rocket launch live?",
+     "ko": "로켓 발사 생중계 본 적 있어요?"
     },
     {
-     "en": "What do you hope for most in the new year?",
-     "ko": "새해에 가장 바라는 게 뭐예요?"
+     "en": "Would you ever want to go to space?",
+     "ko": "우주에 가 보고 싶은 생각 있어요?"
     }
    ],
    "sources": [
     {
-     "name": "Journal of Occurrences",
-     "url": "https://www.journalofoccurrences.com/world-brief-december-19-2026/"
+     "name": "Anadolu Agency (Dec 22)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
     }
    ]
   },
   {
    "headline": {
-    "en": "Big fire in Montreal's Saint-Henri",
-    "ko": "몬트리올 생앙리 대형 화재"
+    "en": "UN picks a caretaker secretary-general for early 2027",
+    "ko": "유엔, 2027년 초 임시 사무총장 추천"
    },
    "summary": [
     {
-     "en": "Fire: a five-alarm fire on Sunday morning, Dec 20, left dozens of residents without homes; over 100 firefighters worked for hours",
-     "ko": "화재: 12월 20일(일) 아침 5단계 화재로 주민 수십 명 집 잃음, 소방관 100명 넘게 몇 시간 진화"
+     "en": "Decision: the Security Council recommended Catherine Pollard as caretaker UN secretary-general for the first two months of 2027",
+     "ko": "결정: 안보리가 캐서린 폴라드를 2027년 첫 두 달 임시 유엔 사무총장으로 추천"
     },
     {
-     "en": "Reminder: holiday lights, candles and space heaters raise fire risk in winter; check your smoke alarms",
-     "ko": "주의: 겨울엔 장식 조명·초·전기 히터로 화재 위험 증가, 화재경보기 점검하기"
+     "en": "Vote: it was agreed by acclamation (no formal vote), announced by Liberia's UN ambassador",
+     "ko": "방식: 공식 표결 없이 만장일치 박수로 결정, 라이베리아 유엔 대사가 발표"
     }
    ],
    "talk": [
     {
-     "en": "When did you last test your smoke alarm?",
-     "ko": "화재경보기 마지막으로 언제 점검했어요?"
+     "en": "Did you know the UN can have a temporary leader?",
+     "ko": "유엔에도 임시 수장이 있을 수 있다는 거 알았어요?"
     },
     {
-     "en": "Do members ask about smoke and CO detectors this time of year?",
-     "ko": "요즘 회원들이 화재·일산화탄소 경보기 많이 물어봐요?"
+     "en": "Who do you think should lead the UN next?",
+     "ko": "다음 유엔 사무총장은 누가 하면 좋을까요?"
     }
    ],
    "sources": [
     {
-     "name": "Global National (Dec 20)",
-     "url": "https://mblip.com/global-national-dec-20-2026-feds-assure-canadians-money-is-safe-after-cyberattack-warnings/"
+     "name": "Anadolu Agency (Dec 22)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
     }
    ]
   },
   {
    "headline": {
-    "en": "Regina man's Christmas lights help mental health",
-    "ko": "리자이나 크리스마스 조명, 정신 건강 돕기"
+    "en": "3,200-year-old tomb linked to Ramses II's son found in Egypt",
+    "ko": "람세스 2세 아들 관련 3,200년 된 무덤 발견"
    },
    "summary": [
     {
-     "en": "Story: 'Ian's Christmas Lights' in Regina raises support for mental health services and has become a yearly community tradition",
-     "ko": "이야기: 리자이나 '이언의 크리스마스 조명'이 정신 건강 서비스를 돕는 매년 동네 전통이 됨"
+     "en": "Find: Egypt announced a burial site linked to Prince Khaemwaset, son of Ramses II, in South Saqqara",
+     "ko": "발견: 이집트가 남부 사카라에서 람세스 2세의 아들 카엠와세트 왕자와 관련된 무덤을 발표"
     },
     {
-     "en": "Idea: many towns have light tours this month; some collect food or donations",
-     "ko": "아이디어: 이번 달 여러 동네에 조명 투어가 있고, 음식이나 기부금을 모으는 곳도 있음"
+     "en": "Details: the site has an 11-metre-deep shaft and burial chambers",
+     "ko": "내용: 11m 깊이의 수직 통로와 매장실이 있음"
     }
    ],
    "talk": [
     {
-     "en": "Is there a good Christmas light display near you this year?",
-     "ko": "올해 근처에 크리스마스 조명 예쁜 곳 있어요?"
+     "en": "Would you like to visit the pyramids someday?",
+     "ko": "언젠가 피라미드 가 보고 싶어요?"
     },
     {
-     "en": "Do you decorate your house with lights, or keep it simple?",
-     "ko": "집에 조명 장식해요, 아니면 간단히 해요?"
+     "en": "Did you like history class in school?",
+     "ko": "학교 다닐 때 역사 수업 좋아했어요?"
     }
    ],
    "sources": [
     {
-     "name": "Global National (Dec 20)",
-     "url": "https://mblip.com/global-national-dec-20-2026-feds-assure-canadians-money-is-safe-after-cyberattack-warnings/"
+     "name": "Anadolu Agency (Dec 22)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Starbucks to renovate 100 Canadian cafés",
+    "ko": "스타벅스, 캐나다 매장 100곳 리모델링"
+   },
+   "summary": [
+    {
+     "en": "Plan: Starbucks will renovate 100 coffeehouses in 50 Canadian communities in fiscal 2027",
+     "ko": "계획: 2027 회계연도에 캐나다 50개 지역 매장 100곳 리모델링"
+    },
+    {
+     "en": "Background: its Canadian network shrank by 52 locations in fiscal 2026",
+     "ko": "배경: 2026 회계연도에 캐나다 매장이 52곳 줄었음"
+    }
+   ],
+   "talk": [
+    {
+     "en": "What's your go-to coffee order?",
+     "ko": "커피는 주로 뭐 마셔요?"
+    },
+    {
+     "en": "Do you bring coffee from home or buy it on the way to work?",
+     "ko": "커피는 집에서 가져와요, 출근길에 사요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Retail Insider (Dec 21)",
+     "url": "https://retail-insider.com/daily-news/2026/12/daily-synopsis-december-21-2026/"
     }
    ]
   }

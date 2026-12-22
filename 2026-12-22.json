@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-22",
+ "covers": {
+  "en": "News from Dec 18–22, 2026",
+  "ko": "2026년 12월 18~22일 뉴스"
+ },
+ "items": [
+  {
+   "headline": {
+    "en": "U.S. threat to double tariffs on Canadian cars from Jan. 1",
+    "ko": "미국, 1월 1일부터 캐나다 자동차 관세 두 배 위협"
+   },
+   "summary": [
+    {
+     "en": "Threat: President Trump has threatened to raise U.S. tariffs on Canadian cars and parts from 25% to 50% on Jan. 1, 2027",
+     "ko": "위협: 트럼프 대통령이 2027년 1월 1일부터 캐나다산 자동차·부품 관세를 25%에서 50%로 올리겠다고 위협"
+    },
+    {
+     "en": "Talks: the U.S. ambassador said the date could slip briefly if there is \"real progress\"; no executive order had been issued as of mid-December",
+     "ko": "협상: 미국 대사는 \"실질적 진전\"이 있으면 잠시 미뤄질 수 있다고 함, 12월 중순까지 행정명령은 안 나옴"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Are you thinking of buying a car before prices go up?",
+     "ko": "가격 오르기 전에 차 살 생각 있어요?"
+    },
+    {
+     "en": "Have customers been asking whether TV or appliance prices will change in January?",
+     "ko": "1월에 TV나 가전 가격이 바뀌냐고 묻는 손님 있었어요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Rio Times (Dec 21)",
+     "url": "https://www.riotimesonline.com/usa-canada-intelligence-brief-monday-december-21-2026/"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Christmas dinner is cheapest in Manitoba",
+    "ko": "크리스마스 저녁, 매니토바가 제일 저렴"
+   },
+   "summary": [
+    {
+     "en": "Survey: Dalhousie University's Agri-Food Analytics Lab and the SAVR app put a Christmas dinner for eight at $117.42 on average in Canada, about $14.68 a person",
+     "ko": "조사: 달하우지 대학 농식품 분석 연구소와 SAVR 앱, 8인 크리스마스 저녁 평균 $117.42 (1인 약 $14.68)"
+    },
+    {
+     "en": "Provinces: Manitoba is the most affordable province and B.C. the most expensive",
+     "ko": "지역: 매니토바가 가장 저렴하고 BC가 가장 비쌈"
+    }
+   ],
+   "talk": [
+    {
+     "en": "What's on your Christmas dinner table this year?",
+     "ko": "올해 크리스마스 저녁엔 뭐 드세요?"
+    },
+    {
+     "en": "Turkey or ham at your place?",
+     "ko": "댁은 칠면조예요, 햄이에요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Western Standard (Dec 18)",
+     "url": "https://www.westernstandard.news/news/christmas-dinner-cheapest-in-manitoba-priciest-in-bc/79704"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Storms ahead of Christmas Eve on the Prairies and in northwest Ontario",
+    "ko": "크리스마스이브 앞두고 대초원·온타리오 북서부에 폭풍"
+   },
+   "summary": [
+    {
+     "en": "Ontario: a winter storm watch for Thunder Bay and 19 areas, Wednesday morning to Thursday night, with 10–30 cm of snow and possible freezing rain",
+     "ko": "온타리오: 선더베이 등 20개 지역 겨울 폭풍 주의보, 수요일 아침~목요일 밤, 눈 10~30cm, 어는 비 가능"
+    },
+    {
+     "en": "Saskatchewan: blizzard warnings for 41 rural municipalities and storm warnings for Regina and Saskatoon, 20–30 cm",
+     "ko": "서스캐처원: 41개 지역 눈보라 경보, 리자이나·새스커툰 폭풍 경보, 20~30cm"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Are you driving anywhere for Christmas? Check the highway report first.",
+     "ko": "크리스마스에 차로 어디 가세요? 출발 전에 도로 상황 꼭 확인하세요."
+    },
+    {
+     "en": "Do you keep a winter kit in your car?",
+     "ko": "차에 겨울 비상 키트 두고 다녀요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Canada News Media (Dec 21)",
+     "url": "https://canadanewsmedia.ca/thunder-bay-winter-storm-watch-christmas-eve/"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "SpaceX catches its Starship booster on flight 16",
+    "ko": "스페이스X, 16번째 스타십 비행에서 부스터 잡아"
+   },
+   "summary": [
+    {
+     "en": "Launch: SpaceX flew its 16th Starship test from Starbase, Texas, and the tower's arms caught the Super Heavy booster",
+     "ko": "발사: 텍사스 스타베이스에서 16번째 스타십 시험 비행, 발사탑 팔이 슈퍼 헤비 부스터를 잡음"
+    },
+    {
+     "en": "Next: the flight carried Starlink V3 satellites; a catch of the upper stage too was not confirmed in early reports",
+     "ko": "다음: 스타링크 V3 위성을 실었고, 위 단(우주선)까지 잡았는지는 초기 보도에서 확인 안 됨"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Did you ever watch a rocket launch live?",
+     "ko": "로켓 발사 생중계 본 적 있어요?"
+    },
+    {
+     "en": "Would you ever want to go to space?",
+     "ko": "우주에 가 보고 싶은 생각 있어요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency (Dec 22)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "UN picks a caretaker secretary-general for early 2027",
+    "ko": "유엔, 2027년 초 임시 사무총장 추천"
+   },
+   "summary": [
+    {
+     "en": "Decision: the Security Council recommended Catherine Pollard as caretaker UN secretary-general for the first two months of 2027",
+     "ko": "결정: 안보리가 캐서린 폴라드를 2027년 첫 두 달 임시 유엔 사무총장으로 추천"
+    },
+    {
+     "en": "Vote: it was agreed by acclamation (no formal vote), announced by Liberia's UN ambassador",
+     "ko": "방식: 공식 표결 없이 만장일치 박수로 결정, 라이베리아 유엔 대사가 발표"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Did you know the UN can have a temporary leader?",
+     "ko": "유엔에도 임시 수장이 있을 수 있다는 거 알았어요?"
+    },
+    {
+     "en": "Who do you think should lead the UN next?",
+     "ko": "다음 유엔 사무총장은 누가 하면 좋을까요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency (Dec 22)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "3,200-year-old tomb linked to Ramses II's son found in Egypt",
+    "ko": "람세스 2세 아들 관련 3,200년 된 무덤 발견"
+   },
+   "summary": [
+    {
+     "en": "Find: Egypt announced a burial site linked to Prince Khaemwaset, son of Ramses II, in South Saqqara",
+     "ko": "발견: 이집트가 남부 사카라에서 람세스 2세의 아들 카엠와세트 왕자와 관련된 무덤을 발표"
+    },
+    {
+     "en": "Details: the site has an 11-metre-deep shaft and burial chambers",
+     "ko": "내용: 11m 깊이의 수직 통로와 매장실이 있음"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Would you like to visit the pyramids someday?",
+     "ko": "언젠가 피라미드 가 보고 싶어요?"
+    },
+    {
+     "en": "Did you like history class in school?",
+     "ko": "학교 다닐 때 역사 수업 좋아했어요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency (Dec 22)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Starbucks to renovate 100 Canadian cafés",
+    "ko": "스타벅스, 캐나다 매장 100곳 리모델링"
+   },
+   "summary": [
+    {
+     "en": "Plan: Starbucks will renovate 100 coffeehouses in 50 Canadian communities in fiscal 2027",
+     "ko": "계획: 2027 회계연도에 캐나다 50개 지역 매장 100곳 리모델링"
+    },
+    {
+     "en": "Background: its Canadian network shrank by 52 locations in fiscal 2026",
+     "ko": "배경: 2026 회계연도에 캐나다 매장이 52곳 줄었음"
+    }
+   ],
+   "talk": [
+    {
+     "en": "What's your go-to coffee order?",
+     "ko": "커피는 주로 뭐 마셔요?"
+    },
+    {
+     "en": "Do you bring coffee from home or buy it on the way to work?",
+     "ko": "커피는 집에서 가져와요, 출근길에 사요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Retail Insider (Dec 21)",
+     "url": "https://retail-insider.com/daily-news/2026/12/daily-synopsis-december-21-2026/"
+    }
+   ]
+  }
+ ]
+}
