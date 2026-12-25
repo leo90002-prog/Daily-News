@@ -1,231 +1,203 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "covers": {
-  "en": "News from Dec 18–24, 2026",
-  "ko": "2026년 12월 18~24일 뉴스"
+  "en": "Christmas edition · Dec 22–25, 2026",
+  "ko": "크리스마스 특집 · 2026년 12월 22~25일"
  },
  "items": [
   {
    "headline": {
-    "en": "Christmas Eve: NORAD is tracking Santa",
-    "ko": "크리스마스이브: NORAD가 산타를 추적해요"
+    "en": "Carney's Christmas message: Canada is \"stronger together\"",
+    "ko": "카니 총리 성탄 메시지: \"함께일 때 더 강하다\""
    },
    "summary": [
     {
-     "en": "How: follow Santa city to city at NoradSanta.org, or call 1-877-HI-NORAD (1-877-446-6723) from 6 a.m. ET (5 a.m. in Winnipeg) on Dec. 24",
-     "ko": "방법: NoradSanta.org에서 도시마다 산타 위치 확인, 또는 12월 24일 동부 오전 6시(위니펙 오전 5시)부터 1-877-HI-NORAD (1-877-446-6723)로 전화"
+     "en": "Message: in his Christmas video on Dec. 24, Prime Minister Mark Carney wished Canadians a Merry Christmas and said Canada is \"stronger together\"",
+     "ko": "메시지: 마크 카니 총리가 12월 24일 성탄 영상에서 메리 크리스마스 인사와 함께 캐나다는 \"함께일 때 더 강하다\"고 말함"
     },
     {
-     "en": "History: it began in 1955 when a child dialled a wrong number that reached a U.S. air defence command, and the Canada–U.S. NORAD took it on",
-     "ko": "역사: 1955년 한 아이가 잘못 건 전화가 미국 방공 사령부로 연결되면서 시작, 이후 캐나다·미국 공동 NORAD가 이어받음"
+     "en": "Also: Minister Marc Miller noted more than 2 billion Christians celebrate Christmas and asked people to remember those who are alone or struggling",
+     "ko": "또: 마크 밀러 장관은 전 세계 20억 명 넘는 기독교인이 성탄을 기념한다며 외롭거나 힘든 이웃을 기억하자고 함"
     }
    ],
    "talk": [
     {
-     "en": "Do your kids (or you!) track Santa on Christmas Eve?",
-     "ko": "크리스마스이브에 아이들(아니면 본인도!) 산타 추적해요?"
+     "en": "Merry Christmas! What are you doing today?",
+     "ko": "메리 크리스마스! 오늘 뭐 하세요?"
     },
     {
-     "en": "What's your family's Christmas Eve tradition?",
-     "ko": "댁의 크리스마스이브 전통은 뭐예요?"
+     "en": "Do you open presents on Christmas Eve or Christmas morning?",
+     "ko": "선물은 이브에 열어요, 크리스마스 아침에 열어요?"
     }
    ],
    "sources": [
     {
-     "name": "FOX 5 New York (Dec 14)",
-     "url": "https://www.fox5ny.com/news/norad-santa-tracker-2026-how-track-santa-phone-number-history-behind"
+     "name": "Reuters via Yahoo (Dec 24)",
+     "url": "https://www.yahoo.com/news/videos/carney-says-canada-stronger-together-193419956.html"
+    },
+    {
+     "name": "Canada Roundup (Dec 24)",
+     "url": "https://gsmglobalnews.com/article/d20261224-mail-canadadigest4.html"
     }
    ]
   },
   {
    "headline": {
-    "en": "Record year for Canadian company deals",
-    "ko": "캐나다 기업 인수합병, 역대급 한 해"
+    "en": "What's closed over the holidays",
+    "ko": "연휴 동안 문 닫는 곳"
    },
    "summary": [
     {
-     "en": "Deals: Canadian corporate deals reached US$251 billion this year, up 34% from all of 2025 and the most since 2007, per Bloomberg",
-     "ko": "거래: 올해 캐나다 기업 거래 규모 2,510억 미국달러, 2025년 전체보다 34% 많고 2007년 이후 최대 (블룸버그)"
+     "en": "Banks: most are closed Dec. 25 and 26, and since Boxing Day is a Saturday, many branches are also closed Mon., Dec. 28; ATMs and online banking still work",
+     "ko": "은행: 대부분 25·26일 휴무, 박싱데이가 토요일이라 28일(월)도 쉬는 지점 많음, ATM·온라인 뱅킹은 가능"
     },
     {
-     "en": "Stocks: the S&P/TSX is up 10.2% this year, heading for a fourth straight yearly gain",
-     "ko": "주식: S&P/TSX 올해 10.2% 상승, 4년 연속 상승 예상"
+     "en": "Mail: Canada Post has no delivery on the holidays or Dec. 28 and resumes Dec. 29; malls are closed today and open Dec. 26 for Boxing Day sales",
+     "ko": "우편: 캐나다 포스트는 공휴일과 28일 배달 없고 29일 재개, 쇼핑몰은 오늘 쉬고 26일 박싱데이 세일로 문 엶"
     }
    ],
    "talk": [
     {
-     "en": "Do you check your RRSP or TFSA at the end of the year?",
-     "ko": "연말에 RRSP나 TFSA 확인해 보세요?"
+     "en": "Are you working Boxing Day?",
+     "ko": "박싱데이에 일해요?"
     },
     {
-     "en": "Any New Year's money goals?",
-     "ko": "새해 돈 관련 목표 있어요?"
+     "en": "Are you going to any Boxing Day sales?",
+     "ko": "박싱데이 세일 가세요?"
     }
    ],
    "sources": [
     {
-     "name": "Now Media (Dec 23)",
-     "url": "https://www.nowmediacities.com/news/5-things-you-need-to-know-this-morning-dec-23-2026/"
+     "name": "CP24 (Dec 22)",
+     "url": "https://www.cp24.com/news/canada/2026/12/22/whats-open-and-closed-on-christmas-boxing-day-and-new-years-in-canada/"
     }
    ]
   },
   {
    "headline": {
-    "en": "New Look Eyewear to be bought by EssilorLuxottica",
-    "ko": "뉴룩 안경, 에실로룩소티카가 인수 추진"
+    "en": "World Juniors start tomorrow: Canada vs. Switzerland",
+    "ko": "내일 세계 주니어 하키 개막: 캐나다 대 스위스"
    },
    "summary": [
     {
-     "en": "Deal: EssilorLuxottica, the maker of Ray-Ban, proposes to buy Montreal-based New Look Vision Group",
-     "ko": "거래: 레이밴 제조사 에실로룩소티카가 몬트리올의 뉴룩 비전 그룹 인수를 제안"
+     "en": "Game: Canada opens the 2027 World Junior Championship against Switzerland on Dec. 26 at Rogers Place in Edmonton",
+     "ko": "경기: 캐나다가 12월 26일 에드먼턴 로저스 플레이스에서 스위스와 2027 세계 주니어 선수권 첫 경기"
     },
     {
-     "en": "Stores: New Look has nearly 500 North American stores, including New Look Eyewear, IRIS and Vogue Optical",
-     "ko": "매장: 뉴룩은 뉴룩 아이웨어·IRIS·보그 옵티컬 등 북미 매장 약 500곳 운영"
+     "en": "Host: the tournament is in Edmonton and Red Deer, Alberta, a holiday hockey tradition for many families",
+     "ko": "개최: 앨버타 에드먼턴과 레드디어에서 열림, 많은 가정의 연휴 하키 전통"
     }
    ],
    "talk": [
     {
-     "en": "Where do you usually buy your glasses?",
-     "ko": "안경은 주로 어디서 맞춰요?"
+     "en": "Are you going to watch the World Juniors?",
+     "ko": "세계 주니어 하키 볼 거예요?"
     },
     {
-     "en": "Have you tried the optical centre here at Costco?",
-     "ko": "여기 코스트코 안경점 이용해 봤어요?"
+     "en": "Who do you think will win gold this year?",
+     "ko": "올해 금메달은 어디가 딸까요?"
     }
    ],
    "sources": [
     {
-     "name": "Retail Insider (Dec 23)",
-     "url": "https://retail-insider.com/daily-news/2026/12/daily-synopsis-december-23-2026/"
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/sports/article/canada-to-open-world-junior-hockey-championship-against-switzerland-in-edmonton/"
     }
    ]
   },
   {
    "headline": {
-    "en": "Canadian Tire changes how it sells Christmas",
-    "ko": "캐나다 타이어, 크리스마스 판매 방식 바꿔"
+    "en": "Just for fun: Ottawa delivers a spare key for Santa",
+    "ko": "재미로: 정부가 산타에게 예비 열쇠 전달"
    },
    "summary": [
     {
-     "en": "Change: holiday items are grouped by shopping occasion, with a bigger toy range",
-     "ko": "변화: 연휴 상품을 쇼핑 상황별로 묶고 장난감 종류를 늘림"
+     "en": "Story: in its yearly holiday release, Transport Canada said Rudolph ate the sleigh hangar key, so Minister Steven MacKinnon rushed a spare to the North Pole",
+     "ko": "내용: 교통부의 연례 성탄 보도자료, 루돌프가 썰매 격납고 열쇠를 먹어 버려 스티븐 매키넌 장관이 북극에 예비 열쇠를 급히 전달"
     },
     {
-     "en": "Prices: gift wrap and decorations come at lower price points",
-     "ko": "가격: 포장지·장식품은 더 낮은 가격대로"
+     "en": "Also: it said the sleigh and reindeer passed their safety inspection and NAV CANADA cleared the flight plan",
+     "ko": "또: 썰매와 순록이 안전 점검을 통과했고 NAV CANADA가 비행 계획을 승인했다고"
     }
    ],
    "talk": [
     {
-     "en": "Did you finish your Christmas shopping?",
-     "ko": "크리스마스 쇼핑 다 끝냈어요?"
+     "en": "Did you leave cookies out for Santa?",
+     "ko": "산타 위해 쿠키 놓아뒀어요?"
     },
     {
-     "en": "What was the busiest day in the store this week?",
-     "ko": "이번 주 매장에서 제일 바빴던 날이 언제였어요?"
+     "en": "What did your family leave out for Santa when you were a kid?",
+     "ko": "어릴 때 산타한테 뭘 놓아뒀어요?"
     }
    ],
    "sources": [
     {
-     "name": "Retail Insider (Dec 23)",
-     "url": "https://retail-insider.com/daily-news/2026/12/daily-synopsis-december-23-2026/"
+     "name": "Canada Roundup (Dec 24)",
+     "url": "https://gsmglobalnews.com/article/d20261224-mail-canadadigest4.html"
     }
    ]
   },
   {
    "headline": {
-    "en": "Fewer Canadian retailers going bankrupt",
-    "ko": "캐나다 소매업 파산 줄어"
+    "en": "U.K. could see its warmest Christmas night on record",
+    "ko": "영국, 역대 가장 따뜻한 크리스마스 밤 될 수도"
    },
    "summary": [
     {
-     "en": "Data: retail bankruptcies and proposals fell 24.9% in the 12 months to October 2026",
-     "ko": "통계: 2026년 10월까지 12개월간 소매업 파산·채무 조정 신청 24.9% 감소"
+     "en": "Forecast: the Met Office gives a 70% chance of beating the warmest Christmas night low of 12.4°C, set in 2023",
+     "ko": "예보: 영국 기상청은 2023년의 크리스마스 밤 최저기온 기록 12.4°C를 깰 확률 70%로 봄"
     },
     {
-     "en": "But: they are still above 2019 levels",
-     "ko": "하지만: 아직 2019년보다는 많음"
+     "en": "Day: highs of 12–14°C are expected, with a 30% chance of beating the 1920 Christmas Day record of 15.6°C",
+     "ko": "낮: 12~14°C 예상, 1920년 크리스마스 최고 기록 15.6°C를 깰 확률 30%"
     }
    ],
    "talk": [
     {
-     "en": "Have you seen any new stores open near you?",
-     "ko": "집 근처에 새로 생긴 가게 있어요?"
+     "en": "Can you imagine a Christmas at 15 degrees?",
+     "ko": "15도인 크리스마스 상상돼요?"
     },
     {
-     "en": "Which store do you miss that closed?",
-     "ko": "문 닫아서 아쉬운 가게 있어요?"
+     "en": "Do you prefer a white Christmas or a warm one?",
+     "ko": "눈 오는 크리스마스가 좋아요, 따뜻한 크리스마스가 좋아요?"
     }
    ],
    "sources": [
     {
-     "name": "Retail Insider (Dec 23)",
-     "url": "https://retail-insider.com/daily-news/2026/12/daily-synopsis-december-23-2026/"
+     "name": "PinkNews (Dec 25, citing Met Office)",
+     "url": "https://www.thepinknews.com/2026/12/25/is-christmas-day-2026-the-warmest-on-record-met-office-forecast-vs-the-15-6c-record/"
     }
    ]
   },
   {
    "headline": {
-    "en": "U.S. and China work to extend their trade truce",
-    "ko": "미국·중국, 무역 휴전 연장 추진"
+    "en": "Over $760,000 in contraband seized at two federal prisons",
+    "ko": "연방 교도소 두 곳에서 76만 달러어치 밀반입품 압수"
    },
    "summary": [
     {
-     "en": "Truce: the deal caps U.S. tariffs on Chinese goods at 20%, and China eased export controls on some rare earths; it expires Jan. 10, 2027",
-     "ko": "휴전: 중국산 제품 미국 관세를 20%로 묶고 중국은 일부 희토류 수출 통제를 풀어 줌, 2027년 1월 10일 만료"
+     "en": "Alberta: on Dec. 19, Drumheller Institution staff seized drugs, tobacco and cell phones worth about $682,000",
+     "ko": "앨버타: 12월 19일 드럼헬러 교도소에서 마약·담배·휴대폰 등 약 $682,000어치 압수"
     },
     {
-     "en": "Talks: China's Commerce Ministry said both sides will put a further extension in place",
-     "ko": "협상: 중국 상무부는 양국이 추가 연장을 시행할 것이라고 밝힘"
+     "en": "Ontario: on Dec. 21, Collins Bay Institution in Kingston seized items worth about $80,000",
+     "ko": "온타리오: 12월 21일 킹스턴 콜린스 베이 교도소에서 약 $80,000어치 압수"
     }
    ],
    "talk": [
     {
-     "en": "Do you check where products are made when you shop?",
-     "ko": "물건 살 때 어디서 만들었는지 확인해요?"
+     "en": "Did you know prisons use drug-detector dogs?",
+     "ko": "교도소에서 마약 탐지견 쓴다는 거 알았어요?"
     },
     {
-     "en": "Have prices on electronics changed much this year?",
-     "ko": "올해 전자제품 가격 많이 바뀌었나요?"
+     "en": "Have you ever met a working police dog?",
+     "ko": "경찰견 실제로 본 적 있어요?"
     }
    ],
    "sources": [
     {
-     "name": "Fortune (Dec 18)",
-     "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
-    }
-   ]
-  },
-  {
-   "headline": {
-    "en": "Few invitations so far in Canada's military immigration stream",
-    "ko": "캐나다 군인 이민 전형, 초청 아직 적어"
-   },
-   "summary": [
-    {
-     "en": "Numbers: only six people have been invited to apply for permanent residence under the Express Entry category for foreign military personnel, launched in February",
-     "ko": "숫자: 2월에 시작한 외국 군인 대상 익스프레스 엔트리 전형에서 영주권 신청 초청은 6명뿐"
-    },
-    {
-     "en": "Note: six invitations don't necessarily mean six new recruits",
-     "ko": "참고: 초청 6명이 곧 신규 입대 6명을 뜻하지는 않음"
-    }
-   ],
-   "talk": [
-    {
-     "en": "Do you know anyone who came to Canada through Express Entry?",
-     "ko": "익스프레스 엔트리로 캐나다 온 사람 알아요?"
-    },
-    {
-     "en": "How long did it take you to settle in Winnipeg?",
-     "ko": "위니펙에 적응하는 데 얼마나 걸렸어요?"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Now Media (Dec 23)",
-     "url": "https://www.nowmediacities.com/news/5-things-you-need-to-know-this-morning-dec-23-2026/"
+     "name": "Canada Roundup (Dec 24)",
+     "url": "https://gsmglobalnews.com/article/d20261224-mail-canadadigest4.html"
     }
    ]
   }
