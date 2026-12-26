@@ -15,7 +15,7 @@ main{max-width:760px;margin:0 auto;padding:20px 16px 64px}
 h1,h2,.pull,.cover b,.item h4{font-family:"Nanum Myeongjo","Apple SD Gothic Neo",Georgia,serif}
 h1{font-size:2.1rem;margin:0;border-bottom:4px double var(--ink);padding-bottom:6px}
 h2{margin:8px 0 0;font-size:1.5rem}h3{font-size:1.05rem;margin:28px 0 8px;color:var(--acc)}
-.sub{color:var(--sub);font-size:.88rem}a{color:var(--acc)}
+.sub{color:var(--sub);font-size:.88rem}.kids{margin:16px 0 8px;padding:12px 14px;border:2px dashed var(--acc);border-radius:12px}.kids p{margin:6px 0 0}a{color:var(--acc)}
 button{font:inherit;cursor:pointer;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
 button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:700}
 #langs{display:flex;justify-content:flex-end;gap:8px;margin-bottom:8px}
@@ -33,7 +33,7 @@ section.card{background:var(--card);border:1px solid var(--line);border-radius:1
 .cover div{padding:14px 20px 20px}.cover b{display:block;font-size:clamp(1.6rem,7vw,2.6rem);line-height:1.25}.cover small{letter-spacing:.2em}
 .lead::first-letter{float:left;font-size:3.3em;line-height:1;padding:4px 8px 0 0;color:var(--acc);font-weight:700}
 .pull{font-size:1.35rem;line-height:1.6;text-align:center;border-block:2px solid var(--ink);padding:18px 4px;margin:24px 0}
-figure{margin:16px 0}figure svg{display:block;width:100%;aspect-ratio:16/9;border-radius:8px}figcaption{font-size:.8rem;color:var(--sub);margin-top:4px}
+figure{margin:16px 0}figure img{display:block;width:100%;max-height:420px;object-fit:contain;border-radius:8px}figure svg{display:block;width:100%;aspect-ratio:16/9;border-radius:8px}figcaption{font-size:.8rem;color:var(--sub);margin-top:4px}
 table{width:100%;border-collapse:collapse;font-size:.93rem}th,td{text-align:left;vertical-align:top;padding:6px 8px 6px 0;border-bottom:1px solid var(--line)}th{color:var(--sub);font-weight:500;width:36%}
 .bar{display:grid;grid-template-columns:minmax(90px,38%) 1fr auto;align-items:center;gap:8px;font-size:.85rem;margin:6px 0}.bar i{display:block;height:12px;background:var(--acc);border-radius:4px}
 details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0}summary{cursor:pointer;font-weight:600}
@@ -53,6 +53,8 @@ input,textarea,select{font:inherit;width:100%;background:var(--bg);color:var(--i
 <script src="news.js"></script>
 <script src="stories.js"></script>
 <script src="verses.js"></script>
+<script src="photos.js"></script>
+<script src="kids.js"></script>
 <script>
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
@@ -66,7 +68,7 @@ const sub=(ko,en)=>$("div",{className:"sub",textContent:T(ko,en)});
 const ul=(a,tag="ul")=>$(tag,{},...a.map(x=>$("li",{textContent:L(x)})));
 const link=(text,href)=>$("a",{href,textContent:text,target:"_blank",rel:"noopener"});
 const card=(...c)=>$("section",{className:"card"},...c);
-const item=([d,i])=>{const day=NEWS.find(n=>n.date===d);return {date:d,...day.items[i]}};
+const item=([d,i])=>{const day=NEWS.find(n=>n.date===d);return {date:d,key:d+"#"+i,...day.items[i]}};
 
 // 자체 제작 표지 그림
 const ART={
@@ -86,6 +88,11 @@ blank:'<path d="M55 90H145M55 120H145M55 150H120"/>'};
 const HUE={globe:"#12395c",dove:"#37506b",cargo:"#6b3a22",bridge:"#1f5a50",column:"#4a3f6b",rocket:"#182044",chip:"#3b2a55",chart:"#264d33",film:"#3a2c24",mosaic:"#6a5423",tree:"#14492f",leaf:"#7a1f25",blank:"#3a3d42"};
 function art(k,wide){const d=$("div");d.innerHTML=`<svg viewBox="${wide?"0 60 200 150":"0 0 200 300"}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="200" height="300" fill="${HUE[k]}"/><g fill="none" stroke="#f3e9d2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"${wide?"":' transform="translate(0 15)"'}>${ART[k]}</g></svg>`;return d.firstChild}
 
+// 관련 사진: photos.js의 PHOTOS[id]가 있으면 쓰고, 없거나 못 읽으면 자체 제작 그림
+function photos(id){return (typeof PHOTOS!=="undefined"&&PHOTOS[id]||[]).map(x=>{
+  const f=$("figure",{});const img=$("img",{src:x.file,alt:L(x.caption),loading:"lazy"});img.onerror=()=>f.remove();
+  f.append(img,$("figcaption",{},L(x.caption)+" · "+x.author+" · "+x.license+" · ",link("Wikimedia Commons",x.page)));return f})}
+const kids=k=>typeof KIDS!=="undefined"&&KIDS[k]?$("div",{className:"kids"},$("b",{textContent:T("🧒 어린이를 위한 쉬운 풀이","🧒 Explained for kids")}),p(KIDS[k])):null;
 function field(id,key,ko,en,tag="input",type){
   const e=$(tag,{id:`${id}-${key}`});if(type)e.type=type;
   if(tag==="select")[T("선택 안 함","None"),"★","★★","★★★","★★★★","★★★★★"].forEach((s,i)=>e.append($("option",{value:i||"",textContent:s})));
@@ -112,6 +119,7 @@ function story(s){
     sub("표지는 자체 제작 그림입니다.","Cover art is our own drawing."),
     h("소개","The story"),...s.intro.map((t,i)=>p(t,i?"":"lead")),
     h("알아두면 좋은 것","Good to know first"),ul(s.know),
+    ...photos(s.id),
     $("figure",{},art(s.art,true),$("figcaption",{textContent:L(s.title)+" · "+T("자체 제작 그림","own illustration")})),
     ...(s.people?[h("주요 인물","People"),$("table",{},...s.people.map(([a,b])=>$("tr",{},$("th",{textContent:L(a)}),$("td",{textContent:L(b)})))),...(s.note?[p(s.note,"sub")]:[])]:[]),
     h("이렇게 흘러갔다","How it unfolded"),...items.map((x,i)=>$("details",{open:i===0},$("summary",{textContent:fmtDate(x.date)+" · "+L(x.headline)}),...x.summary.map(y=>p(y)))),
@@ -126,20 +134,21 @@ function story(s){
     h("대화 한마디","Conversation starters"),talkList(items),
     h("함께 읽을 기사","Read next"),$("p",{},...s.rel.flatMap(id=>[$("button",{textContent:L(STORIES.find(x=>x.id===id).title),onclick:()=>go("s-"+id)})," "])),
     ...mine(s.id),
-    h("출처","Sources"),sourceList(items),sub("출처 링크는 매일 뉴스 요약에 적힌 것입니다. 인물의 직접 발언·인터뷰는 확인하지 못해 싣지 않았습니다.","Links come from the daily summaries. No quotes or interviews are included because none could be verified.")];
+    h("출처","Sources"),sourceList(items),sub("출처 링크는 매일 뉴스 요약에 적힌 것입니다. 인물의 직접 발언·인터뷰는 확인하지 못해 싣지 않았습니다.","Links come from the daily summaries. No quotes or interviews are included because none could be verified."),
+    kids(s.id)];
 }
-function brief(x){return $("details",{},$("summary",{textContent:L(x.headline)}),...x.summary.map(y=>p(y)),$("p",{},$("b",{textContent:T("대화 한마디","Talk")})),ul(x.talk),$("div",{className:"sub"},...x.sources.flatMap((s,i)=>[i?" · ":"",link(s.name,s.url)])))}
+function brief(x){return $("details",{},$("summary",{textContent:L(x.headline)}),...x.summary.map(y=>p(y)),$("p",{},$("b",{textContent:T("대화 한마디","Talk")})),ul(x.talk),$("div",{className:"sub"},...x.sources.flatMap((s,i)=>[i?" · ":"",link(s.name,s.url)])),kids(x.key))}
 function monthView(){
   const list=STORIES.slice(1).map(s=>$("div",{className:"item"},art(s.art,true),$("h4",{textContent:L(s.title)}),p(s.intro[0],"sub"),$("button",{textContent:T("자세히 보기","Read more"),onclick:()=>go("s-"+s.id)})));
   return [$("h2",{textContent:T("2026년 12월호 · 갈라지는 탁자, 다시 놓는 다리","December 2026 · Split tables, new bridges")}),
     p(["G20은 갈라지고, 무역의 다리는 새로 놓였다. 12월 7~25일의 뉴스를 한 권으로.","The G20 split while new trade bridges went up. News of Dec 7–25 in one issue."]),
     h("커버 스토리","Cover story"),card(...story(STORIES[0])),
     h("이달의 기사","This month"),$("div",{className:"list"},...list),
-    h("날짜별 전체 기사","Every story by date"),...[...NEWS].reverse().map(n=>$("details",{},$("summary",{textContent:`${fmtDate(n.date)} · ${n.items.length}${T("건"," stories")}`}),...n.items.map(brief)))];
+    h("날짜별 전체 기사","Every story by date"),...[...NEWS].reverse().map(n=>$("details",{},$("summary",{textContent:`${fmtDate(n.date)} · ${n.items.length}${T("건"," stories")}`}),...n.items.map((x,i)=>brief({key:n.date+"#"+i,...x}))))];
 }
 function specialView(s){
-  const items=s.date?NEWS.find(n=>n.date===s.date).items.map(x=>({date:s.date,...x})):s.list.map(item);
-  return [card($("div",{className:"cover"},art(s.art),$("div",{},$("small",{textContent:"SPECIAL"}),$("b",{textContent:L(s.title)}))),p(s.lede,"sub"),...items.map(brief),
+  const items=s.date?NEWS.find(n=>n.date===s.date).items.map((x,i)=>({date:s.date,key:s.date+"#"+i,...x})):s.list.map(item);
+  return [card($("div",{className:"cover"},art(s.art),$("div",{},$("small",{textContent:"SPECIAL"}),$("b",{textContent:L(s.title)}))),p(s.lede,"sub"),...items.map(x=>brief(x)),
     ...(s.id==="xmas"?[h("성경으로 읽기","A biblical reading"),verse("요한복음 1:5 · 어둠 속의 빛"),p(["성탄의 소식은 휴무 안내와 하키, 산타 이야기 사이에서도 어둠 속에 비치는 빛을 떠올리게 한다.","Between closures, hockey and Santa, Christmas recalls a light shining in the darkness."]),h("나눔 질문","Sharing questions"),ul([["올해 가장 고마웠던 일은?","What are you most grateful for this year?"],["혼자 보내는 사람이 주변에 있는가?","Is anyone near you alone this season?"],["새해에 비추고 싶은 작은 빛은?","What small light will you bring to the new year?"]],"ol")]:[]),
     ...mine(s.id))];
 }
