@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>월간 월드뉴스 노트</title>
+<meta name="claude:search" content="2026년 12월 세계 뉴스를 잡지처럼 읽는 앱. 커버 스토리와 이달의 기사를 배경·해설·토론거리·성경 묵상과 함께 한글과 영어로 읽고 메모를 남긴다. Monthly world news magazine.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;800&display=swap">
+<style>
+:root{--bg:#f4f5f2;--card:#fff;--ink:#17191c;--sub:#62666c;--line:#dcdfda;--acc:#1d5c8a}
+@media (prefers-color-scheme:dark){:root{--bg:#111315;--card:#1a1d21;--ink:#e9ecef;--sub:#9aa1a9;--line:#2e3339;--acc:#6db3e8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:760px;margin:0 auto;padding:20px 16px 64px}
+h1,h2,.pull,.cover b,.item h4{font-family:"Nanum Myeongjo","Apple SD Gothic Neo",Georgia,serif}
+h1{font-size:2.1rem;margin:0;border-bottom:4px double var(--ink);padding-bottom:6px}
+h2{margin:8px 0 0;font-size:1.5rem}h3{font-size:1.05rem;margin:28px 0 8px;color:var(--acc)}
+.sub{color:var(--sub);font-size:.88rem}a{color:var(--acc)}
+button{font:inherit;cursor:pointer;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:700}
+#langs{display:flex;justify-content:flex-end;gap:8px;margin-bottom:8px}
+.mags{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}@media (min-width:560px){.mags{grid-template-columns:repeat(6,1fr)}}
+button.mag{position:relative;width:100%;aspect-ratio:2/3;padding:0;border:0;border-radius:4px;overflow:hidden;background:#111;color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.mag svg{display:block;width:100%;height:calc(100% - 17px);margin-top:17px}
+.mag .head,.mag .mon{position:absolute;left:0;right:0;text-align:center;white-space:nowrap;overflow:hidden}
+.mag .head{top:0;font:800 .55rem/17px Georgia,serif;letter-spacing:.08em;background:#111}
+.mag .mon{bottom:0;padding:2px 0;font-size:.75rem;font-weight:700;background:rgba(0,0,0,.72)}
+.mag.empty{opacity:.45}
+button.mag[aria-pressed=true]{background:#111;color:#fff;outline:3px solid var(--acc);outline-offset:2px}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;overflow:hidden}
+.cover{margin:-20px -20px 16px;background:#111;color:#fff;text-align:center}
+.cover svg{display:block;width:100%;max-width:420px;margin:auto;aspect-ratio:2/3}
+.cover div{padding:14px 20px 20px}.cover b{display:block;font-size:clamp(1.6rem,7vw,2.6rem);line-height:1.25}.cover small{letter-spacing:.2em}
+.lead::first-letter{float:left;font-size:3.3em;line-height:1;padding:4px 8px 0 0;color:var(--acc);font-weight:700}
+.pull{font-size:1.35rem;line-height:1.6;text-align:center;border-block:2px solid var(--ink);padding:18px 4px;margin:24px 0}
+figure{margin:16px 0}figure svg{display:block;width:100%;aspect-ratio:16/9;border-radius:8px}figcaption{font-size:.8rem;color:var(--sub);margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:.93rem}th,td{text-align:left;vertical-align:top;padding:6px 8px 6px 0;border-bottom:1px solid var(--line)}th{color:var(--sub);font-weight:500;width:36%}
+.bar{display:grid;grid-template-columns:minmax(90px,38%) 1fr auto;align-items:center;gap:8px;font-size:.85rem;margin:6px 0}.bar i{display:block;height:12px;background:var(--acc);border-radius:4px}
+details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0}summary{cursor:pointer;font-weight:600}
+blockquote{margin:0 0 10px;padding:2px 0 2px 12px;border-left:3px solid var(--acc)}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.item{border-top:3px solid var(--ink);padding-top:8px}.item h4{margin:4px 0;font-size:1.05rem}.item svg{display:block;width:100%;aspect-ratio:16/9;border-radius:6px}
+input,textarea,select{font:inherit;width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px}textarea{min-height:90px}label{display:block;font-size:.85rem;color:var(--sub);margin-top:10px}
+</style>
+</head>
+<body>
+<main>
+<nav id="langs" aria-label="Language"></nav>
+<h1 id="title"></h1>
+<div class="sub" id="lede"></div>
+<nav id="tabs"></nav>
+<div id="view"></div>
+</main>
+<script src="news.js"></script>
+<script src="stories.js"></script>
+<script src="verses.js"></script>
+<script>
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
+let lang=load("wn-lang","ko"),cur=load("wn-cur","m12"),notes=load("wn-notes",{}),added=load("wn-added",[]);
+const L=x=>Array.isArray(x)?x[lang==="en"?1:0]:x&&typeof x==="object"&&"ko" in x?x[lang]:x;
+const T=(ko,en)=>lang==="en"?en:ko;
+const $=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.append(...c.filter(x=>x!=null&&x!==false));return e};
+const p=(t,cls)=>$("p",{textContent:L(t),className:cls||""});
+const h=(ko,en)=>$("h3",{textContent:T(ko,en)});
+const sub=(ko,en)=>$("div",{className:"sub",textContent:T(ko,en)});
+const ul=(a,tag="ul")=>$(tag,{},...a.map(x=>$("li",{textContent:L(x)})));
+const link=(text,href)=>$("a",{href,textContent:text,target:"_blank",rel:"noopener"});
+const card=(...c)=>$("section",{className:"card"},...c);
+const item=([d,i])=>{const day=NEWS.find(n=>n.date===d);return {date:d,...day.items[i]}};
+
+// 자체 제작 표지 그림
+const ART={
+globe:'<circle cx="100" cy="130" r="70"/><ellipse cx="100" cy="130" rx="32" ry="70"/><path d="M30 130H170M42 90H158M42 170H158M100 60V200"/>',
+dove:'<path d="M40 150Q80 140 95 115Q70 70 110 55Q118 95 130 112Q150 100 168 108L150 120Q145 170 95 172L55 190L68 165Z"/>',
+cargo:'<path d="M25 165H175L155 200H45ZM55 165V135H95V165M100 165V135H140V165M75 135V105H115V135"/>',
+bridge:'<path d="M15 180H185M30 180V80M170 180V80M30 80Q100 180 170 80M65 130V180M100 130V180M135 130V180"/>',
+column:'<path d="M35 85L100 50L165 85ZM50 95V180M83 95V180M117 95V180M150 95V180M30 190H170"/>',
+rocket:'<path d="M100 40Q130 75 125 160H75Q70 75 100 40ZM75 130L52 180L78 165M125 130L148 180L122 165M90 172L100 215L110 172"/><circle cx="100" cy="95" r="13"/>',
+chip:'<rect x="55" y="85" width="90" height="90" rx="10"/><rect x="80" y="110" width="40" height="40"/><path d="M75 85V60M100 85V60M125 85V60M75 175V200M100 175V200M125 175V200M55 105H30M55 130H30M55 155H30M145 105H170M145 130H170M145 155H170"/>',
+chart:'<path d="M30 60V200H175M45 175L80 140L105 155L160 80M135 80H160V106"/>',
+film:'<rect x="45" y="55" width="110" height="160" rx="6"/><path d="M68 55V215M132 55V215M45 87H68M45 119H68M45 151H68M45 183H68M132 87H155M132 119H155M132 151H155M132 183H155"/>',
+mosaic:'<path d="M40 70H160V190H40ZM40 110H160M40 150H160M80 70V190M120 70V190M100 90L140 130L100 170L60 130Z"/>',
+tree:'<path d="M100 45L140 100H118L160 150H128L175 195H25L72 150H40L82 100H60ZM90 195V220H110V195"/>',
+leaf:'<path d="M100 45L115 80L135 70L130 115L158 95L165 115L185 112L170 150L180 162L135 185L140 200L104 193V225H96V193L60 200L65 185L20 162L30 150L15 112L35 115L42 95L70 115L65 70L85 80Z"/>',
+blank:'<path d="M55 90H145M55 120H145M55 150H120"/>'};
+const HUE={globe:"#12395c",dove:"#37506b",cargo:"#6b3a22",bridge:"#1f5a50",column:"#4a3f6b",rocket:"#182044",chip:"#3b2a55",chart:"#264d33",film:"#3a2c24",mosaic:"#6a5423",tree:"#14492f",leaf:"#7a1f25",blank:"#3a3d42"};
+function art(k,wide){const d=$("div");d.innerHTML=`<svg viewBox="${wide?"0 60 200 150":"0 0 200 300"}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="200" height="300" fill="${HUE[k]}"/><g fill="none" stroke="#f3e9d2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"${wide?"":' transform="translate(0 15)"'}>${ART[k]}</g></svg>`;return d.firstChild}
+
+function field(id,key,ko,en,tag="input",type){
+  const e=$(tag,{id:`${id}-${key}`});if(type)e.type=type;
+  if(tag==="select")[T("선택 안 함","None"),"★","★★","★★★","★★★★","★★★★★"].forEach((s,i)=>e.append($("option",{value:i||"",textContent:s})));
+  e.value=notes[id]?.[key]??"";
+  e.oninput=()=>{(notes[id]??={})[key]=e.value;save("wn-notes",notes)};
+  return [$("label",{htmlFor:e.id,textContent:T(ko,en)}),e];
+}
+const mine=id=>[h("내 기록","My notes"),...field(id,"date","읽은 날짜","Date read","input","date"),...field(id,"stars","중요도 별점","How much it matters","select"),...field(id,"memo","생각 메모","Thoughts","textarea"),sub("기록은 이 브라우저에만 저장됩니다.","Saved in this browser only.")];
+
+function verse(r){
+  return $("details",{},$("summary",{textContent:lang==="en"?VERSE_EN[r]:r}),
+    ...VERSES[r].map(([n,k,e])=>$("p",{},$("sup",{textContent:n+" "}),lang==="en"?e:k)),
+    sub("성경전서 개역한글판","King James Version"));
+}
+const VERSE_EN={"창세기 11:1-9 · 바벨탑":"Genesis 11:1-9 · Babel","전도서 4:9-10 · 두 사람이 낫다":"Ecclesiastes 4:9-10 · Two are better","요한복음 1:5 · 어둠 속의 빛":"John 1:5 · Light in darkness","마태복음 20:25-28 · 섬기는 자":"Matthew 20:25-28 · The servant","잠언 17:17 · 위급할 때의 형제":"Proverbs 17:17 · A brother in adversity","누가복음 10:25-37 · 이웃":"Luke 10:25-37 · Neighbour","시편 19:1 · 하늘이 선포하고":"Psalm 19:1 · The heavens declare","마태복음 18:3 · 어린아이와 같이":"Matthew 18:3 · As little children","디모데전서 6:9-10 · 돈을 사랑함":"1 Timothy 6:9-10 · Love of money","전도서 3:4 · 웃을 때가 있고":"Ecclesiastes 3:4 · A time to laugh","누가복음 8:17 · 드러나지 않을 것이 없다":"Luke 8:17 · Nothing hidden","누가복음 12:48 · 많이 받은 자":"Luke 12:48 · Much given"};
+
+const fmtDate=d=>T(`${+d.slice(5,7)}월 ${+d.slice(8)}일`,new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"}));
+const talkList=items=>ul(items.flatMap(x=>x.talk.slice(0,1)));
+const sourceList=items=>{const m=new Map(items.flatMap(x=>x.sources).map(s=>[s.url,s.name]));return $("ul",{},...[...m].map(([u,n])=>$("li",{},link(n,u))))};
+
+function story(s){
+  const items=s.src.map(item).sort((a,b)=>a.date.localeCompare(b.date)), max=Math.max(...(s.nums||[]).map(n=>n[1]));
+  return [$("div",{className:"cover"},art(s.art),$("div",{},$("small",{textContent:s.kicker?L(s.kicker):T("2026년 12월호","DECEMBER 2026")}),$("b",{textContent:L(s.title)}))),
+    sub("표지는 자체 제작 그림입니다.","Cover art is our own drawing."),
+    h("소개","The story"),...s.intro.map((t,i)=>p(t,i?"":"lead")),
+    h("알아두면 좋은 것","Good to know first"),ul(s.know),
+    $("figure",{},art(s.art,true),$("figcaption",{textContent:L(s.title)+" · "+T("자체 제작 그림","own illustration")})),
+    ...(s.people?[h("주요 인물","People"),$("table",{},...s.people.map(([a,b])=>$("tr",{},$("th",{textContent:L(a)}),$("td",{textContent:L(b)})))),...(s.note?[p(s.note,"sub")]:[])]:[]),
+    h("이렇게 흘러갔다","How it unfolded"),...items.map((x,i)=>$("details",{open:i===0},$("summary",{textContent:fmtDate(x.date)+" · "+L(x.headline)}),...x.summary.map(y=>p(y)))),
+    ...(s.nums?[h("숫자로 보기","In numbers"),...s.nums.map(([n,v,u])=>$("div",{className:"bar"},$("span",{textContent:L(n)}),$("span",{},$("i",{style:`width:${v/max*100}%`})),$("b",{textContent:v.toLocaleString("en-US")+(u||"")})))]:[]),
+    ...(s.experts?[h("전문가 평가","What analysts say"),...s.experts.map(([n,t,u])=>$("blockquote",{},$("div",{textContent:L(t)}),link("— "+n,u))),sub("검색 결과 요약을 옮긴 것으로, 원문은 직접 확인하지 못했습니다. 직접 인용이 아닙니다.","Taken from search-result summaries; the original pages were not read. Not direct quotes.")]:[]),
+    ...(s.pull?[p(s.pull,"pull")]:[]),
+    h("해설: 배경","Background"),...s.background.map(t=>p(t)),
+    h("해설: 숨은 의미","Reading between the lines"),sub("편집자(Claude)의 해석과 배경지식입니다.","The editor's (Claude's) interpretation and background knowledge."),...s.meaning.map(([a,b])=>$("details",{},$("summary",{textContent:L(a)}),p(b))),
+    h("읽고 나서 생각해볼 것","Something to think about"),ul(s.think),
+    h("토론거리","For discussion"),ul(s.debate,"ol"),
+    h("성경으로 읽기","A biblical reading"),...s.bible.v.map(verse),$("p",{},$("b",{textContent:T("본문 해설","On the passage")})),p(s.bible.c),$("p",{},$("b",{textContent:T("나눔 질문","Sharing questions")})),ul(s.bible.q,"ol"),
+    h("대화 한마디","Conversation starters"),talkList(items),
+    h("함께 읽을 기사","Read next"),$("p",{},...s.rel.flatMap(id=>[$("button",{textContent:L(STORIES.find(x=>x.id===id).title),onclick:()=>go("s-"+id)})," "])),
+    ...mine(s.id),
+    h("출처","Sources"),sourceList(items),sub("출처 링크는 매일 뉴스 요약에 적힌 것입니다. 인물의 직접 발언·인터뷰는 확인하지 못해 싣지 않았습니다.","Links come from the daily summaries. No quotes or interviews are included because none could be verified.")];
+}
+function brief(x){return $("details",{},$("summary",{textContent:L(x.headline)}),...x.summary.map(y=>p(y)),$("p",{},$("b",{textContent:T("대화 한마디","Talk")})),ul(x.talk),$("div",{className:"sub"},...x.sources.flatMap((s,i)=>[i?" · ":"",link(s.name,s.url)])))}
+function monthView(){
+  const list=STORIES.slice(1).map(s=>$("div",{className:"item"},art(s.art,true),$("h4",{textContent:L(s.title)}),p(s.intro[0],"sub"),$("button",{textContent:T("자세히 보기","Read more"),onclick:()=>go("s-"+s.id)})));
+  return [$("h2",{textContent:T("2026년 12월호 · 갈라지는 탁자, 다시 놓는 다리","December 2026 · Split tables, new bridges")}),
+    p(["G20은 갈라지고, 무역의 다리는 새로 놓였다. 12월 7~25일의 뉴스를 한 권으로.","The G20 split while new trade bridges went up. News of Dec 7–25 in one issue."]),
+    h("커버 스토리","Cover story"),card(...story(STORIES[0])),
+    h("이달의 기사","This month"),$("div",{className:"list"},...list),
+    h("날짜별 전체 기사","Every story by date"),...[...NEWS].reverse().map(n=>$("details",{},$("summary",{textContent:`${fmtDate(n.date)} · ${n.items.length}${T("건"," stories")}`}),...n.items.map(brief)))];
+}
+function specialView(s){
+  const items=s.date?NEWS.find(n=>n.date===s.date).items.map(x=>({date:s.date,...x})):s.list.map(item);
+  return [card($("div",{className:"cover"},art(s.art),$("div",{},$("small",{textContent:"SPECIAL"}),$("b",{textContent:L(s.title)}))),p(s.lede,"sub"),...items.map(brief),
+    ...(s.id==="xmas"?[h("성경으로 읽기","A biblical reading"),verse("요한복음 1:5 · 어둠 속의 빛"),p(["성탄의 소식은 휴무 안내와 하키, 산타 이야기 사이에서도 어둠 속에 비치는 빛을 떠올리게 한다.","Between closures, hockey and Santa, Christmas recalls a light shining in the darkness."]),h("나눔 질문","Sharing questions"),ul([["올해 가장 고마웠던 일은?","What are you most grateful for this year?"],["혼자 보내는 사람이 주변에 있는가?","Is anyone near you alone this season?"],["새해에 비추고 싶은 작은 빛은?","What small light will you bring to the new year?"]],"ol")]:[]),
+    ...mine(s.id))];
+}
+function addView(){
+  const t=$("input",{id:"new-title"});
+  const f=$("form",{},$("label",{htmlFor:"new-title",textContent:T("기사 제목","Story title")}),t,$("p",{},$("button",{textContent:T("목록에 추가","Add")})));
+  f.onsubmit=e=>{e.preventDefault();const v=t.value.trim();if(!v)return;const id="u"+Date.now();added.push({id,title:v});save("wn-added",added);go(id)};
+  return [card($("h2",{textContent:T("기사 추가","Add a story")}),p(["제목을 추가하고 메모를 남기세요. 해설까지 채우려면 Claude에게 기사 제목을 알려 주세요.","Add a title and keep notes. Ask Claude to write the full feature."]),f)];
+}
+function go(id){cur=id;save("wn-cur",id);render();scrollTo(0,document.getElementById("view").offsetTop)}
+function magBtn(id,a,label,head,empty){
+  const b=$("button",{className:"mag"+(empty?" empty":""),ariaPressed:String(cur===id),onclick:()=>go(id)},$("span",{className:"head",textContent:head}),art(a),$("span",{className:"mon",textContent:label}));
+  return b;
+}
+function render(){
+  document.documentElement.lang=lang;
+  document.title=T("월간 월드뉴스 노트","World News Notes");
+  document.getElementById("title").textContent=document.title;
+  document.getElementById("lede").textContent=T("2026년 12월호 · 뉴스 자료 12월 12~25일 요약 기준","December 2026 issue · based on the daily summaries of Dec 12–25");
+  document.getElementById("langs").replaceChildren(...[["ko","한글판"],["en","English"]].map(([k,n])=>$("button",{textContent:n,ariaPressed:String(lang===k),onclick:()=>{lang=k;save("wn-lang",k);render()}})));
+  const months=Array.from({length:12},(_,i)=>magBtn("m"+(i+1),i===11?"globe":"blank",T(`${i+1}월`,new Date(2026,i,1).toLocaleDateString("en-US",{month:"short"})),"WORLD NOTES",i!==11));
+  document.getElementById("tabs").replaceChildren($("div",{className:"mags"},...months),$("div",{className:"mags"},...SPECIALS.map(s=>magBtn(s.id,s.art,L(s.tab),"SPECIAL"))),
+    $("p",{},...added.flatMap(a=>[$("button",{textContent:a.title,ariaPressed:String(cur===a.id),onclick:()=>go(a.id)})," "]),$("button",{textContent:T("+ 기사 추가","+ Add story"),ariaPressed:String(cur==="add"),onclick:()=>go("add")})));
+  const st=STORIES.find(s=>"s-"+s.id===cur),sp=SPECIALS.find(s=>s.id===cur),u=added.find(a=>a.id===cur);
+  let body;
+  if(st)body=[$("p",{},$("button",{textContent:T("← 12월호로","← December issue"),onclick:()=>go("m12")})),card(...story(st))];
+  else if(sp)body=specialView(sp);
+  else if(cur==="add")body=addView();
+  else if(u)body=[card($("h2",{textContent:u.title}),...mine(u.id),$("p",{},$("button",{textContent:T("목록에서 삭제","Remove"),onclick:e=>{if(e.target.dataset.sure){added=added.filter(a=>a.id!==u.id);save("wn-added",added);go("m12")}else{e.target.dataset.sure=1;e.target.textContent=T("한 번 더 누르면 삭제됩니다","Press again to remove")}}})))];
+  else if(cur!=="m12"&&/^m\d+$/.test(cur))body=[card($("h2",{textContent:T(`${cur.slice(1)}월호는 준비 중`,"Issue not available")}),p(["저장된 뉴스 자료가 2026년 12월 12일부터라서 이 달은 비워 두었습니다.","Our news files start on Dec 12, 2026, so this month is left empty."]))];
+  else body=monthView();
+  document.getElementById("view").replaceChildren(...body);
+}
+render();
+</script>
+</body>
+</html>
