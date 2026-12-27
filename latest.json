@@ -1,231 +1,235 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "covers": {
-  "en": "Boxing Day edition · Dec 23–26, 2026",
-  "ko": "박싱데이 특집 · 2026년 12월 23~26일"
+  "en": "News from Dec 23–27, 2026",
+  "ko": "2026년 12월 23~27일 뉴스"
  },
  "items": [
   {
    "headline": {
-    "en": "Stormy Christmas in the Maritimes, over 70,000 lose power",
-    "ko": "해안 지역 폭풍 크리스마스, 7만 가구 넘게 정전"
+    "en": "Bank of Canada: there is enough cash",
+    "ko": "캐나다 중앙은행 \"현금은 충분해요\""
    },
    "summary": [
     {
-     "en": "Outages: more than 70,000 customers in Nova Scotia, New Brunswick and P.E.I. lost power on Christmas morning from high winds and rain",
-     "ko": "정전: 크리스마스 아침 강풍·비로 노바스코샤·뉴브런즈윅·PEI에서 7만 가구 넘게 정전"
+     "en": "Statement: on Dec. 24 the Bank of Canada said it has enough bank notes to meet higher demand, which is above normal holiday levels",
+     "ko": "발표: 12월 24일 중앙은행은 연휴 평소보다 많은 현금 수요를 감당할 지폐가 충분하다고 밝힘"
     },
     {
-     "en": "Elsewhere: up to 120 mm of rain in Newfoundland and southern N.B., wind and snow in Ontario, chilly but clear on the Prairies",
-     "ko": "다른 곳: 뉴펀들랜드·뉴브런즈윅 남부 최대 120mm 비, 온타리오 바람·눈, 대초원은 춥지만 맑음"
+     "en": "Why: some banks had limited cash withdrawals after Ottawa advised people to keep some cash because of cyberattack risks",
+     "ko": "배경: 정부가 사이버 공격에 대비해 현금을 조금 두라고 한 뒤 일부 은행이 현금 인출을 제한했었음"
     }
    ],
    "talk": [
     {
-     "en": "How was your Christmas? Did you stay warm?",
-     "ko": "크리스마스 어땠어요? 따뜻하게 보냈어요?"
+     "en": "Did you have any trouble getting cash this week?",
+     "ko": "이번 주 현금 찾는 데 문제 없었어요?"
     },
     {
-     "en": "Do you have family out east?",
-     "ko": "동부 쪽에 가족 있어요?"
+     "en": "How much cash do you think is enough to keep at home?",
+     "ko": "집에 현금을 얼마나 두면 충분할까요?"
     }
    ],
    "sources": [
     {
-     "name": "CP24 (Dec 25)",
-     "url": "https://www.cp24.com/news/canada/2026/12/25/stormy-christmas-morning-for-parts-of-canada-thousands-without-power-in-maritimes/"
+     "name": "The Seeker (Dec 26)",
+     "url": "https://theseeker.ca/2026/12/seeker-daily-brief-december-26-2026/"
     }
    ]
   },
   {
    "headline": {
-    "en": "Canadian and U.S. astronauts' space station repair continues",
-    "ko": "캐나다·미국 우주비행사의 우주정거장 수리 계속"
+    "en": "Jan. 1 deadline nears on U.S. tariffs for Canadian cars and steel",
+    "ko": "캐나다 자동차·철강 미국 관세, 1월 1일 마감 다가와"
    },
    "summary": [
     {
-     "en": "Repair: NASA plans another spacewalk as early as Sunday to fix a cooling system on the International Space Station",
-     "ko": "수리: NASA가 이르면 일요일 국제우주정거장 냉각 장치를 고치려 다시 우주 유영 계획"
+     "en": "Deadline: President Trump must decide by Jan. 1 whether to raise tariffs on Canadian cars, parts and steel to 50%; no formal order has been issued",
+     "ko": "마감: 트럼프 대통령이 1월 1일까지 캐나다산 자동차·부품·철강 관세를 50%로 올릴지 결정해야 함, 공식 명령은 아직 없음"
     },
     {
-     "en": "Why: U.S. and Canadian astronauts started the repair but could not finish it",
-     "ko": "이유: 미국·캐나다 우주비행사가 수리를 시작했지만 끝내지 못함"
+     "en": "Talks: Politico reports progress on letting a set number of Canadian vehicles in at lower tariffs, but steel talks are harder",
+     "ko": "협상: 정해진 수량의 캐나다 차량은 낮은 관세로 들어가게 하는 데 진전, 철강 협상은 더 어렵다고 폴리티코 보도"
     }
    ],
    "talk": [
     {
-     "en": "Would you ever do a spacewalk?",
-     "ko": "우주 유영 해 볼 생각 있어요?"
+     "en": "Do you think car prices will go up next year?",
+     "ko": "내년에 차 값 오를 것 같아요?"
     },
     {
-     "en": "Did you know a Canadian is on the space station right now?",
-     "ko": "지금 우주정거장에 캐나다인이 있는 거 알았어요?"
+     "en": "Is your car made in Canada, the U.S. or somewhere else?",
+     "ko": "타는 차가 캐나다산이에요, 미국산이에요, 다른 나라 거예요?"
     }
    ],
    "sources": [
     {
-     "name": "Morning Briefing Dec 26 (Anadolu summary)",
-     "url": "https://usmuslims.com/morning-briefing-dec-26-2026-389428h.htm"
+     "name": "The Seeker (Dec 26)",
+     "url": "https://theseeker.ca/2026/12/seeker-daily-brief-december-26-2026/"
     }
    ]
   },
   {
    "headline": {
-    "en": "Christmas storm in the U.S. hits travel",
-    "ko": "미국 크리스마스 폭풍, 여행 차질"
+    "en": "Poll: only 36% confident Carney can get a U.S. trade deal",
+    "ko": "여론조사: 카니가 미국과 무역 협상 타결할 거라는 확신 36%"
    },
    "summary": [
     {
-     "en": "Power: a Christmas storm left more than 200,000 people in the U.S. without power",
-     "ko": "전기: 미국 크리스마스 폭풍으로 20만 명 넘게 정전"
+     "en": "Poll: an Ipsos poll for Global News found 36% are confident in a deal, while 47% are optimistic one comes in 2027",
+     "ko": "조사: 글로벌 뉴스 의뢰 입소스 조사, 타결 확신 36%, 2027년 안에 될 거라 낙관 47%"
     },
     {
-     "en": "Flights: airlines reported more than 340 cancellations and 1,500 delays, so check your flight if you're flying south",
-     "ko": "항공: 결항 340편, 지연 1,500편 이상, 남쪽으로 비행기 타면 항공편 확인"
+     "en": "Split: 40% would take a deal even with compromises, 29% would walk away, 31% are unsure",
+     "ko": "의견: 양보해서라도 타결 40%, 협상 결렬 감수 29%, 모르겠다 31%"
     }
    ],
    "talk": [
     {
-     "en": "Are you flying anywhere this holiday?",
-     "ko": "이번 연휴에 비행기 타고 어디 가요?"
+     "en": "Do you buy Canadian more than before?",
+     "ko": "예전보다 캐나다 제품을 더 사요?"
     },
     {
-     "en": "What's the worst flight delay you've ever had?",
-     "ko": "겪어 본 최악의 비행기 지연은요?"
+     "en": "Have prices at the store changed much this year?",
+     "ko": "올해 매장 가격 많이 바뀌었나요?"
     }
    ],
    "sources": [
     {
-     "name": "Morning Briefing Dec 26 (Anadolu summary)",
-     "url": "https://usmuslims.com/morning-briefing-dec-26-2026-389428h.htm"
+     "name": "The Rio Times (Dec 26)",
+     "url": "https://www.riotimesonline.com/usa-canada-intelligence-brief-saturday-december-26-2026"
     }
    ]
   },
   {
    "headline": {
-    "en": "Pope Leo prays for peace at Christmas Eve Mass",
-    "ko": "레오 교황, 성탄 전야 미사에서 평화 기도"
+    "en": "Bank of Canada rate at 2.75%; next decision Jan. 27",
+    "ko": "캐나다 기준금리 2.75%, 다음 결정은 1월 27일"
    },
    "summary": [
     {
-     "en": "Mass: Pope Leo XIV prayed for peace around the world at Christmas Eve Mass at the Vatican",
-     "ko": "미사: 레오 14세 교황이 바티칸 성탄 전야 미사에서 세계 평화를 위해 기도"
+     "en": "Rate: the overnight rate is 2.75% after a rise on Dec. 9",
+     "ko": "금리: 12월 9일 인상 후 기준금리 2.75%"
     },
     {
-     "en": "Message: he urged people to serve humanity wherever it is \"wounded or humiliated\"",
-     "ko": "메시지: \"상처받고 모욕당한\" 곳 어디서든 사람들을 섬기자고 당부"
+     "en": "Next: the next decision, with the Monetary Policy Report, is Wednesday, Jan. 27, 2027",
+     "ko": "다음: 통화정책 보고서와 함께 2027년 1월 27일(수) 다음 결정"
     }
    ],
    "talk": [
     {
-     "en": "Did you go to church on Christmas Eve?",
-     "ko": "성탄 전야에 교회(성당) 갔어요?"
+     "en": "Is your mortgage renewing soon?",
+     "ko": "모기지 갱신 곧 해요?"
     },
     {
-     "en": "What does Christmas mean to you?",
-     "ko": "크리스마스는 어떤 의미예요?"
+     "en": "Fixed or variable, which would you pick now?",
+     "ko": "지금이라면 고정 금리랑 변동 금리 중 뭘 고를래요?"
     }
    ],
    "sources": [
     {
-     "name": "Morning Briefing Dec 26 (Anadolu summary)",
-     "url": "https://usmuslims.com/morning-briefing-dec-26-2026-389428h.htm"
+     "name": "The Rio Times (Dec 26)",
+     "url": "https://www.riotimesonline.com/usa-canada-intelligence-brief-saturday-december-26-2026"
     }
    ]
   },
   {
    "headline": {
-    "en": "Christmas truce in Ukraine ends; more holiday truces planned",
-    "ko": "우크라이나 성탄 휴전 끝나, 연휴 휴전 더 예정"
+    "en": "Monday, Dec. 28 is a day off for many",
+    "ko": "12월 28일(월), 많은 사람들이 쉬는 날"
    },
    "summary": [
     {
-     "en": "Truce: the two-day Russia–Ukraine Christmas ceasefire ended Friday; both sides said major long-range strikes stopped but accused each other of violations",
-     "ko": "휴전: 러시아·우크라이나의 이틀간 성탄 휴전이 금요일 끝남, 양측 모두 대규모 장거리 공격은 멈췄다면서도 서로 위반했다고 주장"
+     "en": "Why: Boxing Day fell on a Saturday, so Monday, Dec. 28 is a substitute holiday for federal and many Ontario workplaces",
+     "ko": "이유: 박싱데이가 토요일이라 연방 직장과 많은 온타리오 직장은 28일(월)을 대체 휴일로 쉼"
     },
     {
-     "en": "Next: two more holiday truces are planned, for New Year's and Orthodox Christmas (Jan. 7)",
-     "ko": "다음: 새해와 정교회 성탄절(1월 7일)에 휴전 두 번 더 예정"
+     "en": "Closed: many banks, Canada Post offices, Service Canada and CRA offices are closed Monday; mail resumes Dec. 29",
+     "ko": "휴무: 월요일엔 많은 은행·우체국·서비스 캐나다·국세청 사무소가 쉼, 우편은 29일 재개"
     }
    ],
    "talk": [
     {
-     "en": "Do you know anyone who celebrates Christmas on Jan. 7?",
-     "ko": "1월 7일에 성탄절 지내는 사람 알아요?"
+     "en": "Are you working Monday or off?",
+     "ko": "월요일에 일해요, 쉬어요?"
     },
     {
-     "en": "Winnipeg has a big Ukrainian community. Have you tried perogies at a church sale?",
-     "ko": "위니펙엔 우크라이나계가 많죠. 교회 바자회 페로기 먹어 봤어요?"
+     "en": "Did the store get busy after Christmas?",
+     "ko": "크리스마스 지나고 매장 바빠졌어요?"
     }
    ],
    "sources": [
     {
-     "name": "Morning Briefing Dec 26 (Anadolu summary)",
-     "url": "https://usmuslims.com/morning-briefing-dec-26-2026-389428h.htm"
+     "name": "The Rio Times (Dec 26)",
+     "url": "https://www.riotimesonline.com/usa-canada-intelligence-brief-saturday-december-26-2026"
+    },
+    {
+     "name": "CP24 (Dec 22)",
+     "url": "https://www.cp24.com/news/canada/2026/12/22/whats-open-and-closed-on-christmas-boxing-day-and-new-years-in-canada/"
     }
    ]
   },
   {
    "headline": {
-    "en": "Finland shoots down a likely Russian cruise missile",
-    "ko": "핀란드, 러시아 순항미사일로 보이는 물체 격추"
+    "en": "LeBron and Bronny James play against each other",
+    "ko": "르브론·브로니 제임스 부자, 처음으로 맞대결"
    },
    "summary": [
     {
-     "en": "Event: on Dec. 23 Finland shot down what was very likely a Russian cruise missile near Pyhäjärvi and summoned Russia's ambassador",
-     "ko": "사건: 12월 23일 핀란드가 퓌헤예르비 근처에서 러시아 순항미사일로 보이는 물체를 격추하고 러시아 대사를 불러들임"
+     "en": "First: LeBron and Bronny James became the first father and son to face each other in an NBA game",
+     "ko": "최초: 르브론과 브로니 제임스가 NBA 경기에서 맞붙은 첫 부자가 됨"
     },
     {
-     "en": "Calm: Finland's president said there was no reason to think it was a deliberate attack",
-     "ko": "진정: 핀란드 대통령은 고의적 공격으로 볼 이유는 없다고 함"
+     "en": "Score: LeBron's 76ers beat Bronny's Lakers 126–104 on Friday",
+     "ko": "점수: 금요일 르브론의 76ers가 브로니의 레이커스를 126대 104로 이김"
     }
    ],
    "talk": [
     {
-     "en": "Have you ever been to Finland or Scandinavia?",
-     "ko": "핀란드나 북유럽 가 본 적 있어요?"
+     "en": "Would you ever play a sport against your parents?",
+     "ko": "부모님이랑 운동 경기로 맞붙어 본 적 있어요?"
     },
     {
-     "en": "Winnipeg winters vs. Finland winters, which is colder?",
-     "ko": "위니펙 겨울이랑 핀란드 겨울, 어디가 더 추울까요?"
+     "en": "Do you watch basketball or more hockey?",
+     "ko": "농구 봐요, 아니면 하키를 더 봐요?"
     }
    ],
    "sources": [
     {
-     "name": "Morning Briefing Dec 26 (Anadolu summary)",
-     "url": "https://usmuslims.com/morning-briefing-dec-26-2026-389428h.htm"
+     "name": "Morning Briefing Dec 27 (Anadolu summary)",
+     "url": "https://www.usmuslims.com/morning-briefing-dec-27-2026-389528h.htm"
     }
    ]
   },
   {
    "headline": {
-    "en": "Bitcoin back above $50,000",
-    "ko": "비트코인 다시 5만 달러 넘어"
+    "en": "Report: hackers used AI chatbots in a $400M crypto theft",
+    "ko": "보도: 해커들이 AI 챗봇 써서 4억 달러 암호화폐 탈취"
    },
    "summary": [
     {
-     "en": "Price: Bitcoin rose above US$50,000, up 4% in 24 hours",
-     "ko": "가격: 비트코인이 24시간 동안 4% 올라 5만 미국달러를 넘음"
+     "en": "Report: a Wall Street Journal investigation says North Korean hackers used AI chatbots to target over 1,400 victims",
+     "ko": "보도: 월스트리트저널 조사, 북한 해커들이 AI 챗봇을 이용해 1,400명 넘게 노림"
     },
     {
-     "en": "Year: it is still down about 42.6% for 2026",
-     "ko": "올해: 2026년 전체로는 아직 약 42.6% 하락"
+     "en": "Loss: they stole more than US$400 million in crypto; the FBI calls the operation \"FaceStealer\"",
+     "ko": "피해: 4억 미국달러 넘는 암호화폐 탈취, FBI는 이 작전을 \"페이스스틸러\"라고 부름"
     }
    ],
    "talk": [
     {
-     "en": "Do you own any crypto?",
-     "ko": "암호화폐 갖고 있어요?"
+     "en": "Do you get scam texts or emails often?",
+     "ko": "사기 문자나 이메일 자주 받아요?"
     },
     {
-     "en": "Would you rather save in a bank or invest?",
-     "ko": "은행에 저축하는 게 좋아요, 투자하는 게 좋아요?"
+     "en": "What's the best way to spot a scam message?",
+     "ko": "사기 메시지는 어떻게 알아보는 게 좋을까요?"
     }
    ],
    "sources": [
     {
-     "name": "Morning Briefing Dec 26 (Anadolu summary)",
-     "url": "https://usmuslims.com/morning-briefing-dec-26-2026-389428h.htm"
+     "name": "Morning Briefing Dec 27 (Anadolu summary)",
+     "url": "https://www.usmuslims.com/morning-briefing-dec-27-2026-389528h.htm"
     }
    ]
   }
