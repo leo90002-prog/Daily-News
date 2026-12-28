@@ -1,7 +1,7 @@
 #!/bin/bash
 # Run from a work folder holding a copy of engine/. Downloads the 3D library and the narrator voice.
 set -e
-npm pack three@0.188.0 >/dev/null && tar xzf three-0.188.0.tgz
+npm pack --silent three@0.188.0 >/dev/null 2>&1 && tar xzf three-0.188.0.tgz
 [ -d kokoro-multi-lang-v1_0 ] || curl -sL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2 | tar xj
 [ -d sherpa-onnx-whisper-base.en ] || curl -sL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.en.tar.bz2 | tar xj
 pip install --break-system-packages -q sherpa-onnx soundfile numpy 2>/dev/null
