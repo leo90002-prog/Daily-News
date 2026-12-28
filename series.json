@@ -1,11 +1,57 @@
 {
- "next": 2,
+ "next": 11,
  "done": [
   {
    "ep": 1,
    "title": "The 93rd Minute",
    "date": "2026-12-29",
    "ended": "Ziggy's bicycle kick beats the Turtles 2-1. Teaser: The Fridge, a giant keeper who fills the goal, wakes up."
+  },
+  {
+   "ep": 2,
+   "title": "The Fridge",
+   "ended": "Ziggy rolls it between The Fridge's legs, 1-0"
+  },
+  {
+   "ep": 3,
+   "title": "The Wall",
+   "ended": "He chips a twelve-man wall, 1-0"
+  },
+  {
+   "ep": 4,
+   "title": "Wrong Boots",
+   "ended": "He scores in bunny slippers; the keeper saves the slipper"
+  },
+  {
+   "ep": 5,
+   "title": "Own Goal",
+   "ended": "Cocky in sunglasses, he scores past his own keeper"
+  },
+  {
+   "ep": 6,
+   "title": "The Bench",
+   "ended": "Dropped, then a young fan hands him a ball and he trains alone in the rain"
+  },
+  {
+   "ep": 7,
+   "title": "Snow Day",
+   "ended": "He rolls into a giant snowball and scores"
+  },
+  {
+   "ep": 8,
+   "title": "Keeper for a Day",
+   "ended": "He goes in goal and saves a last-minute penalty"
+  },
+  {
+   "ep": 9,
+   "title": "Extra Time",
+   "ended": "The final ends 2-2 after 120 minutes, penalties"
+  },
+  {
+   "ep": 10,
+   "title": "The Last Penalty",
+   "ended": "He chips The Fridge, the Comets win the cup, and the two become friends. The End...?"
   }
- ]
+ ],
+ "note": "Season 1 (episodes 1-10) and a bonus, Trick Shots, were made and sent on 2026-12-28. Do not make more episodes until Manlee asks for season 2."
 }
