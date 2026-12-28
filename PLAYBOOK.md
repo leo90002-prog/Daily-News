@@ -1,7 +1,7 @@
 # Daily "In this town" Shorts: how to make a batch
 
 Work in a new folder outside this repo: copy `engine/*` there and run `bash setup.sh` in it.
-`script.py` and the `Lz` array in `main.js` hold the first 10 videos. Read both, and `lib.js`, as the worked example. Then replace only `V` and `Lz` (plus any new props) with the new batch.
+`script.py` and the `Lz` array in `main.js` hold the second set of 10 videos (the first set is in the git history). Read both, and `lib.js`, as the worked example. Then replace only `V` and `Lz` (plus any new props) with the new batch.
 
 ## Writing
 - 10 new rules, none the same as or close to an entry in `used.json`. Six short lines each, 12-16 s:
@@ -21,3 +21,5 @@ Work in a new folder outside this repo: copy `engine/*` there and run `bash setu
 3. `node shoot.js still 0,1,...,9`, then `bash mont.sh <ids>`, and LOOK at every sheet. Fix cropped faces or signs, hidden jokes, overlaps.
 4. `node shoot.js film 0,2,4,6,8 > r1.log 2>&1` and `node shoot.js film 1,3,5,7,9 > r2.log 2>&1`, both in the background, about 15 minutes. Keep waiting in the foreground until all are done.
 5. Check each MP4 with ffprobe (1080x1920, sound, 10-20 s) and look at 3 frames of each. Leave out any video that is broken or not funny. Fewer good ones beats 10.
+
+Add new words to engine/lexicon_extra.txt. Helpers near the top of `Lz` (rope, leaves, house, post, donut, table, sunM, button, night, can, drops, light, beard, swap, birdHead, snowman, carrot, board) can be reused, but not the same jokes.

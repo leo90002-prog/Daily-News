@@ -13,6 +13,7 @@ waited w ˈ A ɾ ᵻ d
 voted v ˈ O ɾ ᵻ d
 bawk b ˈ ɔ k
 L
+cat lexicon_extra.txt >> kokoro-multi-lang-v1_0/lexicon-us-en.txt
 mkdir -p v out
 (python3 -m http.server 8123 --bind 127.0.0.1 >/dev/null 2>&1 &)
 echo ready
