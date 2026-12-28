@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-28",
+ "covers": {
+  "en": "News from Dec 24–28, 2026",
+  "ko": "2026년 12월 24~28일 뉴스"
+ },
+ "items": [
+  {
+   "headline": {
+    "en": "Canadian astronaut helps fix the space station's cooling",
+    "ko": "캐나다 우주비행사, 우주정거장 냉각 장치 수리 성공"
+   },
+   "summary": [
+    {
+     "en": "Fix: Canadian Space Agency astronaut Joshua Kutryk and NASA's Anil Menon finished a 6-hour, 9-minute spacewalk to replace a failed cooling pump",
+     "ko": "수리: 캐나다우주국 조슈아 쿠트릭과 NASA 아닐 메논이 6시간 9분 우주 유영으로 고장 난 냉각 펌프 교체"
+    },
+    {
+     "en": "Background: the pump broke on Dec. 21; the first repair try on Christmas Eve fell short, and this was Kutryk's third spacewalk",
+     "ko": "배경: 12월 21일 펌프 고장, 성탄 전야 첫 수리는 못 끝냈고 이번이 쿠트릭의 세 번째 우주 유영"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Did you know a Canadian fixed the space station over Christmas?",
+     "ko": "크리스마스 동안 캐나다인이 우주정거장을 고친 거 알았어요?"
+    },
+    {
+     "en": "Would you work on Christmas if you were in space?",
+     "ko": "우주에 있다면 크리스마스에도 일할 수 있겠어요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency (Dec 28)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    },
+    {
+     "name": "The Weather Network (Dec 24)",
+     "url": "https://www.theweathernetwork.com/en/news/science/space/joshua-kutryk-conducts-3rd-spacewalk-during-emergency-space-station-repairs"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Geoffrey Hinton warns of a \"very bleak future\" without AI rules",
+    "ko": "제프리 힌턴, AI 규제 없으면 \"매우 암울한 미래\" 경고"
+   },
+   "summary": [
+    {
+     "en": "Warning: the Toronto-based AI pioneer told ABC's This Week the future looks very bleak without AI regulation",
+     "ko": "경고: 토론토의 AI 선구자 힌턴이 ABC 방송에서 AI 규제가 없으면 미래가 매우 암울하다고 말함"
+    },
+    {
+     "en": "Risks: he pointed to cyberattacks, AI-designed viruses and mass unemployment",
+     "ko": "위험: 사이버 공격, AI가 설계한 바이러스, 대규모 실업을 꼽음"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Do you use AI apps at home or at work?",
+     "ko": "집이나 직장에서 AI 앱 써요?"
+    },
+    {
+     "en": "Do you think AI will change jobs like ours?",
+     "ko": "AI가 우리 같은 일자리도 바꿀 것 같아요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency (Dec 28)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Paris department store BHV closes after 170 years",
+    "ko": "파리 백화점 BHV, 170년 만에 문 닫아"
+   },
+   "summary": [
+    {
+     "en": "Closing: Paris's BHV department store, opened in 1856, closed for good, along with its Parly 2 store",
+     "ko": "폐점: 1856년 문을 연 파리 BHV 백화점이 팔리2 매장과 함께 영업 종료"
+    },
+    {
+     "en": "Jobs: the two stores employed about 650 people",
+     "ko": "일자리: 두 매장 직원 약 650명"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Which store do you miss that closed, like Hudson's Bay?",
+     "ko": "허드슨스 베이처럼 문 닫아서 아쉬운 가게 있어요?"
+    },
+    {
+     "en": "Do you prefer shopping in stores or online?",
+     "ko": "매장 쇼핑이 좋아요, 온라인이 좋아요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency (Dec 28)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Serbia: student-backed candidate claims presidential win",
+    "ko": "세르비아: 학생 지지 후보, 대선 승리 선언"
+   },
+   "summary": [
+    {
+     "en": "Result: Radomir Saičić, backed by student protesters, declared victory in the snap presidential election; an election watchdog projected about 84%",
+     "ko": "결과: 학생 시위대가 지지한 라도미르 사이치치가 조기 대선 승리 선언, 선거 감시 단체 예측 약 84%"
+    },
+    {
+     "en": "But: the ruling SNS party boycotted, turnout was only about 33%, and final results are pending",
+     "ko": "하지만: 집권당 SNS가 불참했고 투표율은 약 33%, 최종 결과는 아직"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Did you vote in the last election here?",
+     "ko": "지난 선거에서 투표했어요?"
+    },
+    {
+     "en": "Do young people where you grew up care about politics?",
+     "ko": "자란 곳의 젊은이들은 정치에 관심 많아요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency (Dec 28)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Ancient Chinese silk manuscripts go home",
+    "ko": "고대 중국 비단 문서, 고국으로"
+   },
+   "summary": [
+    {
+     "en": "Return: China recovered the final volume of the Zidanku Silk Manuscripts, about 2,300 years old, from the U.S.",
+     "ko": "반환: 중국이 약 2,300년 된 쯔단쿠 백서의 마지막 권을 미국에서 돌려받음"
+    },
+    {
+     "en": "Handover: it was handed to the Chinese Consulate in New York on Nov. 9",
+     "ko": "인계: 11월 9일 뉴욕 중국 영사관에 전달"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Should museums return items to their home countries?",
+     "ko": "박물관은 유물을 원래 나라에 돌려줘야 할까요?"
+    },
+    {
+     "en": "What's the oldest thing your family owns?",
+     "ko": "집에 있는 제일 오래된 물건이 뭐예요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency (Dec 28)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "Türkiye's Melissa Vargas named best female volleyball player",
+    "ko": "튀르키예 멜리사 바르가스, 올해 최고 여자 배구 선수"
+   },
+   "summary": [
+    {
+     "en": "Award: Melissa Vargas, 27, was named the best female volleyball player of 2026",
+     "ko": "수상: 27세 멜리사 바르가스가 2026년 최고 여자 배구 선수로 선정"
+    },
+    {
+     "en": "Highlight: she scored 33 points and was MVP as Türkiye beat Brazil 3–1 in the VNL final",
+     "ko": "활약: VNL 결승에서 33점을 올리며 MVP, 튀르키예가 브라질을 3대 1로 이김"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Did you play volleyball in school?",
+     "ko": "학교 다닐 때 배구 했어요?"
+    },
+    {
+     "en": "What sport do you like to watch besides hockey?",
+     "ko": "하키 말고 어떤 스포츠 보는 거 좋아해요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency (Dec 28)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  {
+   "headline": {
+    "en": "World Rapid Chess Championship under way in Istanbul",
+    "ko": "이스탄불에서 세계 래피드 체스 선수권 진행 중"
+   },
+   "summary": [
+    {
+     "en": "Lead: Kateryna Lagno leads the women's event with 7 points after 8 rounds",
+     "ko": "선두: 여자부에서 카테리나 라그노가 8라운드 뒤 7점으로 선두"
+    },
+    {
+     "en": "Close: four players are just behind on 6.5 points",
+     "ko": "접전: 네 명이 6.5점으로 바짝 뒤쫓음"
+    }
+   ],
+   "talk": [
+    {
+     "en": "Do you play chess or any board games?",
+     "ko": "체스나 보드게임 해요?"
+    },
+    {
+     "en": "What game does your family play over the holidays?",
+     "ko": "연휴에 가족이랑 무슨 게임 해요?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency (Dec 28)",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  }
+ ]
+}
