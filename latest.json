@@ -1,235 +1,231 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "covers": {
-  "en": "News from Dec 24–28, 2026",
-  "ko": "2026년 12월 24~28일 뉴스"
+  "en": "News from Dec 27–29, 2026 · New Year money changes",
+  "ko": "2026년 12월 27~29일 뉴스 · 새해 돈 관련 변화"
  },
  "items": [
   {
    "headline": {
-    "en": "Canadian astronaut helps fix the space station's cooling",
-    "ko": "캐나다 우주비행사, 우주정거장 냉각 장치 수리 성공"
+    "en": "What changes on Jan. 1: TFSA, CPP and tax brackets",
+    "ko": "1월 1일부터 바뀌는 것: TFSA·CPP·세율 구간"
    },
    "summary": [
     {
-     "en": "Fix: Canadian Space Agency astronaut Joshua Kutryk and NASA's Anil Menon finished a 6-hour, 9-minute spacewalk to replace a failed cooling pump",
-     "ko": "수리: 캐나다우주국 조슈아 쿠트릭과 NASA 아닐 메논이 6시간 9분 우주 유영으로 고장 난 냉각 펌프 교체"
+     "en": "Money: the TFSA limit rises to $7,500, and someone eligible since 2009 who never contributed has $116,500 of room",
+     "ko": "돈: TFSA 한도 $7,500로 인상, 2009년부터 자격이 있었는데 한 번도 안 넣었다면 총 한도 $116,500"
     },
     {
-     "en": "Background: the pump broke on Dec. 21; the first repair try on Christmas Eve fell short, and this was Kutryk's third spacewalk",
-     "ko": "배경: 12월 21일 펌프 고장, 성탄 전야 첫 수리는 못 끝냈고 이번이 쿠트릭의 세 번째 우주 유영"
+     "en": "Paycheque: the employee CPP base rate drops from 4.95% to 4.75%, and federal tax brackets rise 2.6% with inflation",
+     "ko": "월급: 직원 CPP 기본 요율 4.95%→4.75%로 인하, 연방 세율 구간은 물가에 맞춰 2.6% 상향"
     }
    ],
    "talk": [
     {
-     "en": "Did you know a Canadian fixed the space station over Christmas?",
-     "ko": "크리스마스 동안 캐나다인이 우주정거장을 고친 거 알았어요?"
+     "en": "Are you putting money in your TFSA in January?",
+     "ko": "1월에 TFSA에 돈 넣을 거예요?"
     },
     {
-     "en": "Would you work on Christmas if you were in space?",
-     "ko": "우주에 있다면 크리스마스에도 일할 수 있겠어요?"
+     "en": "Did you know CPP deductions go down a little next year?",
+     "ko": "내년에 CPP 공제가 조금 줄어드는 거 알았어요?"
     }
    ],
    "sources": [
     {
-     "name": "Anadolu Agency (Dec 28)",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
-    },
-    {
-     "name": "The Weather Network (Dec 24)",
-     "url": "https://www.theweathernetwork.com/en/news/science/space/joshua-kutryk-conducts-3rd-spacewalk-during-emergency-space-station-repairs"
+     "name": "Canada News Media: The Canada Brief (Dec 28)",
+     "url": "https://canadanewsmedia.ca/the-canada-brief-week-of-december-28-2026"
     }
    ]
   },
   {
    "headline": {
-    "en": "Geoffrey Hinton warns of a \"very bleak future\" without AI rules",
-    "ko": "제프리 힌턴, AI 규제 없으면 \"매우 암울한 미래\" 경고"
+    "en": "January benefit payment dates",
+    "ko": "1월 정부 지원금 지급일"
    },
    "summary": [
     {
-     "en": "Warning: the Toronto-based AI pioneer told ABC's This Week the future looks very bleak without AI regulation",
-     "ko": "경고: 토론토의 AI 선구자 힌턴이 ABC 방송에서 AI 규제가 없으면 미래가 매우 암울하다고 말함"
+     "en": "Early: the Canada Groceries and Essentials Benefit (the former GST/HST credit) pays Jan. 5",
+     "ko": "초: 식료품·생필품 지원금(예전 GST/HST 크레딧) 1월 5일"
     },
     {
-     "en": "Risks: he pointed to cyberattacks, AI-designed viruses and mass unemployment",
-     "ko": "위험: 사이버 공격, AI가 설계한 바이러스, 대규모 실업을 꼽음"
+     "en": "Later: Canada child benefit Jan. 20, Canada Disability Benefit Jan. 21, CPP and Old Age Security Jan. 27",
+     "ko": "이후: 캐나다 아동 수당 1월 20일, 장애 수당 1월 21일, CPP·노령연금 1월 27일"
     }
    ],
    "talk": [
     {
-     "en": "Do you use AI apps at home or at work?",
-     "ko": "집이나 직장에서 AI 앱 써요?"
+     "en": "Do you get the child benefit too?",
+     "ko": "아동 수당 받아요?"
     },
     {
-     "en": "Do you think AI will change jobs like ours?",
-     "ko": "AI가 우리 같은 일자리도 바꿀 것 같아요?"
+     "en": "Do you use a budget app to track your money?",
+     "ko": "돈 관리 앱 써요?"
     }
    ],
    "sources": [
     {
-     "name": "Anadolu Agency (Dec 28)",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+     "name": "Canada News Media: The Canada Brief (Dec 28)",
+     "url": "https://canadanewsmedia.ca/the-canada-brief-week-of-december-28-2026"
     }
    ]
   },
   {
    "headline": {
-    "en": "Paris department store BHV closes after 170 years",
-    "ko": "파리 백화점 BHV, 170년 만에 문 닫아"
+    "en": "Recall: TheraTears eye drops may not be sterile",
+    "ko": "리콜: 테라티어스 안약, 무균 상태가 아닐 수 있어"
    },
    "summary": [
     {
-     "en": "Closing: Paris's BHV department store, opened in 1856, closed for good, along with its Parly 2 store",
-     "ko": "폐점: 1856년 문을 연 파리 BHV 백화점이 팔리2 매장과 함께 영업 종료"
+     "en": "Recall: Health Canada says all lots of TheraTears eye drops may not be sterile",
+     "ko": "리콜: 캐나다 보건부, 테라티어스 안약 전 제품이 무균 상태가 아닐 수 있다고 발표"
     },
     {
-     "en": "Jobs: the two stores employed about 650 people",
-     "ko": "일자리: 두 매장 직원 약 650명"
+     "en": "Action: stop using them and check with a pharmacist if you have eye problems",
+     "ko": "조치: 사용을 멈추고 눈에 이상이 있으면 약사와 상담"
     }
    ],
    "talk": [
     {
-     "en": "Which store do you miss that closed, like Hudson's Bay?",
-     "ko": "허드슨스 베이처럼 문 닫아서 아쉬운 가게 있어요?"
+     "en": "Do you use eye drops? Check the brand!",
+     "ko": "안약 써요? 브랜드 확인해 보세요!"
     },
     {
-     "en": "Do you prefer shopping in stores or online?",
-     "ko": "매장 쇼핑이 좋아요, 온라인이 좋아요?"
+     "en": "Has a customer ever asked you about a recall?",
+     "ko": "리콜 관련해서 물어본 손님 있었어요?"
     }
    ],
    "sources": [
     {
-     "name": "Anadolu Agency (Dec 28)",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+     "name": "Canada News Media: The Canada Brief (Dec 28)",
+     "url": "https://canadanewsmedia.ca/the-canada-brief-week-of-december-28-2026"
     }
    ]
   },
   {
    "headline": {
-    "en": "Serbia: student-backed candidate claims presidential win",
-    "ko": "세르비아: 학생 지지 후보, 대선 승리 선언"
+    "en": "Bigger insured mortgages for first-time buyers from Feb. 1",
+    "ko": "2월 1일부터 첫 집 구매자 보험 모기지 한도 확대"
    },
    "summary": [
     {
-     "en": "Result: Radomir Saičić, backed by student protesters, declared victory in the snap presidential election; an election watchdog projected about 84%",
-     "ko": "결과: 학생 시위대가 지지한 라도미르 사이치치가 조기 대선 승리 선언, 선거 감시 단체 예측 약 84%"
+     "en": "Change: from Feb. 1, first-time and new-home buyers can get insured mortgages on homes up to $1.5 million",
+     "ko": "변경: 2월 1일부터 첫 집·새 집 구매자는 150만 달러까지 보험 모기지 가능"
     },
     {
-     "en": "But: the ruling SNS party boycotted, turnout was only about 33%, and final results are pending",
-     "ko": "하지만: 집권당 SNS가 불참했고 투표율은 약 33%, 최종 결과는 아직"
+     "en": "Terms: amortizations of up to 30 years are allowed",
+     "ko": "조건: 상환 기간 최대 30년"
     }
    ],
    "talk": [
     {
-     "en": "Did you vote in the last election here?",
-     "ko": "지난 선거에서 투표했어요?"
+     "en": "Are you thinking of buying a home soon?",
+     "ko": "곧 집 살 생각 있어요?"
     },
     {
-     "en": "Do young people where you grew up care about politics?",
-     "ko": "자란 곳의 젊은이들은 정치에 관심 많아요?"
+     "en": "Are houses in Winnipeg still more affordable than Toronto?",
+     "ko": "위니펙 집값이 아직 토론토보다 낫죠?"
     }
    ],
    "sources": [
     {
-     "name": "Anadolu Agency (Dec 28)",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+     "name": "Canada News Media: The Canada Brief (Dec 28)",
+     "url": "https://canadanewsmedia.ca/the-canada-brief-week-of-december-28-2026"
     }
    ]
   },
   {
    "headline": {
-    "en": "Ancient Chinese silk manuscripts go home",
-    "ko": "고대 중국 비단 문서, 고국으로"
+    "en": "Bank of Canada nearly held rates before its December hike",
+    "ko": "캐나다 중앙은행, 12월 인상 전 동결도 고려"
    },
    "summary": [
     {
-     "en": "Return: China recovered the final volume of the Zidanku Silk Manuscripts, about 2,300 years old, from the U.S.",
-     "ko": "반환: 중국이 약 2,300년 된 쯔단쿠 백서의 마지막 권을 미국에서 돌려받음"
+     "en": "Summary: the bank's deliberation notes show it considered holding at 2.5% before raising to 2.75% on Dec. 9",
+     "ko": "요약: 회의 요약에 따르면 12월 9일 2.75%로 올리기 전 2.5% 동결도 검토"
     },
     {
-     "en": "Handover: it was handed to the Chinese Consulate in New York on Nov. 9",
-     "ko": "인계: 11월 9일 뉴욕 중국 영사관에 전달"
+     "en": "Next: the next rate decision is in January (Jan. 27)",
+     "ko": "다음: 다음 금리 결정은 1월 27일"
     }
    ],
    "talk": [
     {
-     "en": "Should museums return items to their home countries?",
-     "ko": "박물관은 유물을 원래 나라에 돌려줘야 할까요?"
+     "en": "Do you think rates will go up again?",
+     "ko": "금리가 또 오를 것 같아요?"
     },
     {
-     "en": "What's the oldest thing your family owns?",
-     "ko": "집에 있는 제일 오래된 물건이 뭐예요?"
+     "en": "Are you paying down debt or saving first?",
+     "ko": "빚 먼저 갚아요, 저축 먼저 해요?"
     }
    ],
    "sources": [
     {
-     "name": "Anadolu Agency (Dec 28)",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+     "name": "Canada News Media: The Canada Brief (Dec 28)",
+     "url": "https://canadanewsmedia.ca/the-canada-brief-week-of-december-28-2026"
     }
    ]
   },
   {
    "headline": {
-    "en": "Türkiye's Melissa Vargas named best female volleyball player",
-    "ko": "튀르키예 멜리사 바르가스, 올해 최고 여자 배구 선수"
+    "en": "CRA online accounts down Jan. 8–11",
+    "ko": "국세청 온라인 계정, 1월 8~11일 중단"
    },
    "summary": [
     {
-     "en": "Award: Melissa Vargas, 27, was named the best female volleyball player of 2026",
-     "ko": "수상: 27세 멜리사 바르가스가 2026년 최고 여자 배구 선수로 선정"
+     "en": "Outage: CRA online accounts will be unavailable from 10 p.m. ET Jan. 8 to 6 a.m. ET Jan. 11 for maintenance",
+     "ko": "중단: 정비로 동부 시간 1월 8일 밤 10시~11일 오전 6시 국세청 온라인 계정 이용 불가"
     },
     {
-     "en": "Highlight: she scored 33 points and was MVP as Türkiye beat Brazil 3–1 in the VNL final",
-     "ko": "활약: VNL 결승에서 33점을 올리며 MVP, 튀르키예가 브라질을 3대 1로 이김"
+     "en": "Winnipeg time: that's 9 p.m. Jan. 8 to 5 a.m. Jan. 11",
+     "ko": "위니펙 시간: 1월 8일 밤 9시~11일 오전 5시"
     }
    ],
    "talk": [
     {
-     "en": "Did you play volleyball in school?",
-     "ko": "학교 다닐 때 배구 했어요?"
+     "en": "Do you file your taxes online yourself?",
+     "ko": "세금 신고 온라인으로 직접 해요?"
     },
     {
-     "en": "What sport do you like to watch besides hockey?",
-     "ko": "하키 말고 어떤 스포츠 보는 거 좋아해요?"
+     "en": "Do you have your CRA My Account set up?",
+     "ko": "국세청 마이 어카운트 만들어 뒀어요?"
     }
    ],
    "sources": [
     {
-     "name": "Anadolu Agency (Dec 28)",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+     "name": "Canada News Media: The Canada Brief (Dec 28)",
+     "url": "https://canadanewsmedia.ca/the-canada-brief-week-of-december-28-2026"
     }
    ]
   },
   {
    "headline": {
-    "en": "World Rapid Chess Championship under way in Istanbul",
-    "ko": "이스탄불에서 세계 래피드 체스 선수권 진행 중"
+    "en": "McDavid wins it in overtime for the Oilers",
+    "ko": "맥데이비드, 연장전 결승골로 오일러스 승리"
    },
    "summary": [
     {
-     "en": "Lead: Kateryna Lagno leads the women's event with 7 points after 8 rounds",
-     "ko": "선두: 여자부에서 카테리나 라그노가 8라운드 뒤 7점으로 선두"
+     "en": "Game: Connor McDavid scored in overtime as Edmonton beat Columbus 4–3 on Sunday",
+     "ko": "경기: 일요일 코너 맥데이비드가 연장전 골을 넣어 에드먼턴이 콜럼버스를 4대 3으로 이김"
     },
     {
-     "en": "Close: four players are just behind on 6.5 points",
-     "ko": "접전: 네 명이 6.5점으로 바짝 뒤쫓음"
+     "en": "Streak: it was the Oilers' fourth straight win",
+     "ko": "연승: 오일러스 4연승"
     }
    ],
    "talk": [
     {
-     "en": "Do you play chess or any board games?",
-     "ko": "체스나 보드게임 해요?"
+     "en": "Are you a Jets fan or do you cheer for another team?",
+     "ko": "제츠 팬이에요, 다른 팀 응원해요?"
     },
     {
-     "en": "What game does your family play over the holidays?",
-     "ko": "연휴에 가족이랑 무슨 게임 해요?"
+     "en": "Who's the best hockey player right now?",
+     "ko": "지금 최고의 하키 선수는 누구예요?"
     }
    ],
    "sources": [
     {
-     "name": "Anadolu Agency (Dec 28)",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+     "name": "Canada News Media: The Canada Brief (Dec 28)",
+     "url": "https://canadanewsmedia.ca/the-canada-brief-week-of-december-28-2026"
     }
    ]
   }
