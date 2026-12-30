@@ -38,9 +38,9 @@ out=[]
 for vi,(id,sky,L) in enumerate(V):
     pos=0;parts=[];lines=[]
     for li,(who,say,cap,fx) in enumerate(L):
-        a=np.array(tts.generate(say,sid=18,speed=1.03).samples)
+        a=np.array(tts.generate(say,sid=18,speed=1.0).samples)
         ix=np.where(abs(a)>.012)[0];a=a[max(0,ix[0]-300):ix[-1]+1200]
-        last=li==len(L)-1;hold=1.5 if last else .16
+        last=li==len(L)-1;hold=2.0 if last else .3
         sd=a.size/SR;d=round((sd+hold)*30)/30
         ws=(cap or say).split();wt=[len(re.sub(r'\W','',w))+1.6+(3.2 if w[-1] in '.!?' else 1.8 if w[-1]==',' else 0) for w in ws]
         wt[-1]-=3.0 if ws[-1][-1] in '.!?' else 0;c=np.cumsum([0]+wt)/sum(wt)*sd

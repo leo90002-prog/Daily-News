@@ -11,7 +11,7 @@ export function sign(txt,w,h,bg,fg,x,y,z,p){const c=document.createElement('canv
  const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshLambertMaterial({map:t,transparent:!bg}));m.position.set(x,y,z);p&&p.add(m);return m}
 // faces
 const fc={};
-function face(e){if(fc[e])return fc[e];const c=document.createElement('canvas');c.width=c.height=256;const q=c.getContext('2d');q.lineCap='round';q.lineJoin='round';
+export function face(e){if(fc[e])return fc[e];const c=document.createElement('canvas');c.width=c.height=256;const q=c.getContext('2d');q.lineCap='round';q.lineJoin='round';
  const [ex,op]=e.split('|');const I='#22202b';q.fillStyle=q.strokeStyle=I;q.lineWidth=11;
  const eye=(x,h=46,w=26)=>{q.fillStyle=I;q.beginPath();q.roundRect(x-w/2,108-h/2,w,h,13);q.fill();q.fillStyle='#fff';q.beginPath();q.arc(x+4,108-h/4,6,0,7);q.fill()};
  const ln=(...a)=>{q.beginPath();q.moveTo(a[0],a[1]);for(let i=2;i<a.length;i+=2)q.lineTo(a[i],a[i+1]);q.stroke()};
