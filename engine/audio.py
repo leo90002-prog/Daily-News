@@ -19,6 +19,9 @@ def sfx(n):
     if n=='ice':t=T(.6);return sum(np.sin(2*np.pi*f*t)*np.exp(-t*k) for f,k in((2300,11),(3170,14),(4400,18)))*.22+R.normal(size=t.size)*np.exp(-t*45)*.4
     if n in('rain','sizzle'):t=T(1.8);x=R.normal(size=t.size);x=x-lp(x,7) if n=='sizzle' else lp(x,5);return x*np.sin(np.pi*t/1.8)*(.12 if n=='sizzle' else .3)
     if n=='thunder':t=T(1.8);return lp(R.normal(size=t.size),60)*np.exp(-t*2.2)*4+R.normal(size=t.size)*np.exp(-t*25)*.5
+    if n=='splash':t=T(.7);x=R.normal(size=t.size);return (lp(x,7)*2.2+.25*np.sin(2*np.pi*(500*t+300*np.sin(9*t))))*np.exp(-t*6)*np.minimum(1,t*40)*.7
+    if n=='crunch':t=T(.45);x=R.normal(size=t.size);return lp(x,3)*(np.sin(2*np.pi*13*t)**6+.15)*np.exp(-t*5)*1.1
+    if n=='quack':t=T(.28);f=420-250*t;return np.tanh(3*np.sin(2*np.pi*f*t))*(.6+.4*np.sin(2*np.pi*60*t))*np.exp(-t*9)*np.minimum(1,t*60)*.45
     if n=='cluck':t=T(.25);return np.sign(np.sin(2*np.pi*(700*t+900*t*t)))*np.exp(-t*14)*.12
 def music(d,seed):
     bpm=[112,120,126,108,124,116,118,104,114,122][seed];b=60/bpm;o=np.zeros(int(d*SR)+SR)
