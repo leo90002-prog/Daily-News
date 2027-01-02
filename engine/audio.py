@@ -22,6 +22,15 @@ def sfx(n):
     if n=='splash':t=T(.7);x=R.normal(size=t.size);return (lp(x,7)*2.2+.25*np.sin(2*np.pi*(500*t+300*np.sin(9*t))))*np.exp(-t*6)*np.minimum(1,t*40)*.7
     if n=='crunch':t=T(.45);x=R.normal(size=t.size);return lp(x,3)*(np.sin(2*np.pi*13*t)**6+.15)*np.exp(-t*5)*1.1
     if n=='quack':t=T(.28);f=420-250*t;return np.tanh(3*np.sin(2*np.pi*f*t))*(.6+.4*np.sin(2*np.pi*60*t))*np.exp(-t*9)*np.minimum(1,t*60)*.45
+    if n=='tuba':t=T(.75);f=58+10*np.exp(-t*9);return np.tanh(2.2*sum(np.sin(2*np.pi*np.cumsum(f)/SR*k)/k**.8 for k in range(1,8)))*np.minimum(1,t*30)*np.exp(-np.maximum(0,t-.4)*9)*.9
+    if n=='drum':t=T(.25);return R.normal(size=t.size)*np.exp(-t*22)*.5+np.sin(2*np.pi*(190*t-120*t*t))*np.exp(-t*16)*.8
+    if n=='ding':t=T(1.3);return sum(np.sin(2*np.pi*f*t)*np.exp(-t*k) for f,k in((3136,3.5),(5010,5),(7900,8)))*.3
+    if n=='honk':t=T(.34);f=330+130*np.minimum(1,t*9)-160*t;ph=2*np.pi*np.cumsum(f)/SR;return np.tanh(2.5*(np.sin(ph)+.6*np.sin(2*ph+.4)+.4*np.sin(3*ph)))*np.sin(np.pi*t/.34)**.5*.45
+    if n=='knock':
+        o=np.zeros(int(.8*SR))
+        for i in range(3):
+            t=T(.15);s=int(i*.2*SR);o[s:s+t.size]+=np.sin(2*np.pi*(210*t-200*t*t))*np.exp(-t*35)*1.3
+        return o
     if n=='cluck':t=T(.25);return np.sign(np.sin(2*np.pi*(700*t+900*t*t)))*np.exp(-t*14)*.12
 def music(d,seed):
     bpm=[112,120,126,108,124,116,118,104,114,122][seed];b=60/bpm;o=np.zeros(int(d*SR)+SR)
@@ -40,14 +49,18 @@ def music(d,seed):
 out=[]
 for vi,(id,sky,L) in enumerate(V):
     pos=0;parts=[];lines=[]
-    for li,(who,say,cap,fx) in enumerate(L):
+    for li,(who,say,cap,fx,*op) in enumerate(L):
+        op=op[0] if op else {}
         a=np.array(tts.generate(say,sid=18,speed=1.0).samples)
         ix=np.where(abs(a)>.012)[0];a=a[max(0,ix[0]-300):ix[-1]+1200]
-        last=li==len(L)-1;hold=2.0 if last else .3
+        last=li==len(L)-1;hold=2.0 if last else op.get('hold',.42)
         sd=a.size/SR;d=round((sd+hold)*30)/30
         ws=(cap or say).split();wt=[len(re.sub(r'\W','',w))+1.6+(3.2 if w[-1] in '.!?' else 1.8 if w[-1]==',' else 0) for w in ws]
         wt[-1]-=3.0 if ws[-1][-1] in '.!?' else 0;c=np.cumsum([0]+wt)/sum(wt)*sd
         lines.append(dict(t0=pos,d=d,sd=sd,words=[[w.strip('.,').upper(),float(c[i]),float(c[i+1]),w[-1] in '.!?,'] for i,w in enumerate(ws)]))
+        if 'echo' in op:
+            b=a.copy();k=int(op['echo']*a.size);b[:k]=0;b[k:k+400]*=np.linspace(0,1,min(400,b[k:k+400].size));a=np.concatenate([a,np.zeros(int(.65*SR))])
+            for dl,g in((.17,.5),(.34,.3),(.5,.16)):q=int(dl*SR);a[q:q+b.size]+=b*g
         parts.append((pos,a,sd,fx));pos=round((pos+d)*30)/30
     mix=music(pos,vi)*.34;m=np.ones(mix.size);mix[-int(.4*SR):]*=np.linspace(1,0,int(.4*SR))
     for p,a,sd,fx in parts:
